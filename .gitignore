@@ -6,6 +6,9 @@ graft/
 backup-before-*/
 *.zip
 
+# Reference model without confirmed reuse rights
+assets/reference/ferrari.glb
+
 # Downloaded source models and photographs. Only the files that the build scripts read are kept.
 assets/collection/*
 !assets/collection/credits.json

@@ -2,7 +2,7 @@
 
 Open index.html locally. The gallery displays three fixed renders of each model. The GLBs are standalone and use metres, +Y up, −Z forward, with a ground-centred origin. Width includes mirrors.
 
-From HillbrowRush with the existing npm dependencies and Edge installed, run `node refine.cjs` then `node verify-fleet.cjs`. The second command renders the models and rebuilds the report, thumbnails and offline gallery data. It checks dimensions, pivot count, reflected geometry and all 39 gallery views.
+From HillbrowRush with the existing npm dependencies and Edge installed, run `node tools/refine.cjs` then `node tools/verify-fleet.cjs`. The second command renders the models and rebuilds the report, thumbnails and offline gallery data. It checks dimensions, pivot count, reflected geometry and all 39 gallery views.
 
 ## BMW X5
 

@@ -2,7 +2,7 @@
 
 A driving game set in Hillbrow, Berea and Yeoville, Johannesburg. It runs offline in the browser.
 
-![Pretoria Street, Hillbrow](hillbrow.png)
+![Pretoria Street, Hillbrow](docs/images/hillbrow.png)
 
 ## Play
 
@@ -27,11 +27,24 @@ Each option can also be changed on its own. **Show frame rate** displays the spe
 
 On a laptop with two graphics chips the browser may pick the slower one. The Graphics panel names the one in use. If it is the integrated chip, open Windows **Settings > System > Display > Graphics**, add your browser, choose **High performance** and restart the browser.
 
+## Folders
+
+| Folder | Contents |
+| --- | --- |
+| src/car, src/city, src/game | Game code |
+| data | Packed models, map and sounds that the game loads. Built by the tools |
+| lib | Three.js |
+| assets | Source art and map data that the tools read |
+| tools | Scripts that bake and pack the data |
+| tests | Automated checks |
+| docs | Guides, screenshots and X5 test figures |
+| archive | Old prototype, not used by the game |
+
 ## More
 
-- [DISTRICT.md](DISTRICT.md): the city, mission, credits and how to rebuild the data
-- [X5.md](X5.md): car handling, proving ground and vehicle credits
+- [docs/DISTRICT.md](docs/DISTRICT.md): the city, mission, credits and how to rebuild the data
+- [docs/X5.md](docs/X5.md): car handling, proving ground and vehicle credits
 
-Tests need Node.js and Edge: `npm install`, then `node test-district.cjs`, `node test-mission.cjs`, `node test-x5.cjs` and `node bench.cjs`.
+Tests need Node.js and Edge: `npm install`, then `npm test`.
 
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL. Car model by BMW Car IT, CC BY 4.0. This is an unofficial project with no link to BMW.

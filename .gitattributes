@@ -1,5 +1,3 @@
 # The packed data files are compared byte for byte, so keep line endings as they are.
 * -text
-district-data.js -diff
-x5-data.js -diff
-engine-data.js -diff
+data/*.js -diff

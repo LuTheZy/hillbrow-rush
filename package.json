@@ -1,4 +1,10 @@
 {
+  "name": "hillbrow-rush",
+  "private": true,
+  "scripts": {
+    "test": "node tests/bench.cjs && node tests/test-x5.cjs && node tests/test-district.cjs && node tests/test-mission.cjs",
+    "pack": "node tools/pack-x5.cjs && node tools/pack-district.cjs"
+  },
   "dependencies": {
     "playwright-core": "^1.55.0",
     "three": "^0.160.0"
