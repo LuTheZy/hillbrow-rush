@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Hillbrow Rush • Photo references</title>
+<style>body{font:16px system-ui;color:#e5e7ed;background:#101721;margin:28px}main{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}img{display:block;width:100%;height:260px;object-fit:contain;background:#0c111b;margin-bottom:8px}a{color:#b3e4ff}</style>
+<h1>Hillbrow • street and skyline studies</h1>
+<p>Open a photograph for its source and credits. These images are local art references. The game uses separate textures.</p><main></main>
+<script>
+for(const [name,caption] of Object.entries({
+'Street_scene_in_Hillbrow.jpg':'Street trees and parked cars',
+'Street_scene_in_Hillbrow,_Johannesburg,_South_Africa.jpg':'Apartment blocks and shopfronts',
+'Commissioner_Street,_Johannesburg.jpg':'Street lighting and road markings',
+'Ponte_City_(3464450399).jpg':'Ponte City and Hillbrow Tower',
+'Hillbrow_Tower.jpg':'Hillbrow Tower',
+'Highway_intersection_Johannesburg.jpg':'Junction, traffic and robot details'})){
+ const link=document.createElement('a'),img=new Image()
+ img.src=name;img.alt=caption
+ link.href='https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(name)
+ link.append(img,caption);document.querySelector('main').append(link)
+}
+</script></html>
+

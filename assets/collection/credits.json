@@ -1,0 +1,307 @@
+{
+  "BMW": {
+    "name": "BMW X5 G05 \u00b7 2018",
+    "source": "https://github.com/bmwcarit/digital-car-3d/tree/master/G05",
+    "authors": "BMW Car IT",
+    "license": "CC BY 4.0",
+    "provider": "BMW"
+  },
+  "1980s-boxy-hatchback": {
+    "name": "1980s Boxy Hatchback",
+    "source": "https://mint.gg/free-3d-models/1980s-boxy-hatchback",
+    "authors": "Mint",
+    "license": "CC0",
+    "provider": "Mint"
+  },
+  "1980s-boxy-sedan": {
+    "name": "1980s Boxy Sedan",
+    "source": "https://mint.gg/free-3d-models/1980s-boxy-sedan",
+    "authors": "Mint",
+    "license": "CC0",
+    "provider": "Mint"
+  },
+  "1990s-compact-hatchback": {
+    "name": "1990s Compact Hatchback",
+    "source": "https://mint.gg/free-3d-models/1990s-compact-hatchback",
+    "authors": "Mint",
+    "license": "CC0",
+    "provider": "Mint"
+  },
+  "1990s-family-sedan": {
+    "name": "1990s Family Sedan",
+    "source": "https://mint.gg/free-3d-models/1990s-family-sedan",
+    "authors": "Mint",
+    "license": "CC0",
+    "provider": "Mint"
+  },
+  "1990s-tuner-coupe": {
+    "name": "1990s Tuner Coupe",
+    "source": "https://mint.gg/free-3d-models/1990s-tuner-coupe",
+    "authors": "Mint",
+    "license": "CC0",
+    "provider": "Mint"
+  },
+  "blue-rally-hatchback": {
+    "name": "Blue Rally Hatchback",
+    "source": "https://mint.gg/free-3d-models/blue-rally-hatchback",
+    "authors": "Mint",
+    "license": "CC0",
+    "provider": "Mint"
+  },
+  "cast-iron-storm-drain-grate": {
+    "name": "Cast Iron Storm Drain Grate",
+    "source": "https://mint.gg/free-3d-models/cast-iron-storm-drain-grate",
+    "authors": "Mint",
+    "license": "CC0",
+    "provider": "Mint"
+  },
+  "concrete_road_barrier": {
+    "name": "Concrete Road Barrier",
+    "source": "https://polyhaven.com/a/concrete_road_barrier",
+    "authors": "Amal Kumar",
+    "coords": null,
+    "license": "CC0",
+    "provider": "Poly Haven"
+  },
+  "covered_car": {
+    "name": "Covered Car",
+    "source": "https://polyhaven.com/a/covered_car",
+    "authors": "MP",
+    "coords": null,
+    "license": "CC0",
+    "provider": "Poly Haven"
+  },
+  "drift-sedan": {
+    "name": "Drift Sedan",
+    "source": "https://mint.gg/free-3d-models/drift-sedan",
+    "authors": "Mint",
+    "license": "CC0",
+    "provider": "Mint"
+  },
+  "fire_hydrant": {
+    "name": "Fire Hydrant",
+    "source": "https://polyhaven.com/a/fire_hydrant",
+    "authors": "Gon\u00e7alo Fel\u00edcio",
+    "coords": null,
+    "license": "CC0",
+    "provider": "Poly Haven"
+  },
+  "green-metal-dumpster": {
+    "name": "Green Metal Dumpster",
+    "source": "https://mint.gg/free-3d-models/green-metal-dumpster",
+    "authors": "Mint",
+    "license": "CC0",
+    "provider": "Mint"
+  },
+  "highway_bridge_sunset": {
+    "name": "Highway Bridge Sunset",
+    "source": "https://polyhaven.com/a/highway_bridge_sunset",
+    "authors": "Dario Barresi, Jenelle van Heerden",
+    "coords": [
+      -26.048136,
+      27.999209
+    ],
+    "license": "CC0",
+    "provider": "Poly Haven"
+  },
+  "modular_electricity_poles": {
+    "name": "Modular Electricity Poles",
+    "source": "https://polyhaven.com/a/modular_electricity_poles",
+    "authors": "James Ray Cock",
+    "coords": null,
+    "license": "CC0",
+    "provider": "Poly Haven"
+  },
+  "modular_factory_facade": {
+    "name": "Modular Factory Facade",
+    "source": "https://polyhaven.com/a/modular_factory_facade",
+    "authors": "James Ray Cock",
+    "coords": null,
+    "license": "CC0",
+    "provider": "Poly Haven"
+  },
+  "modular_street_seating": {
+    "name": "Modular Street Seating",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "authors": "Stuart Attenborrow",
+    "coords": null,
+    "license": "CC0",
+    "provider": "Poly Haven"
+  },
+  "modular_urban_apartments_facade": {
+    "name": "Modular Urban Apartments Facade",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "authors": "James Ray Cock",
+    "coords": null,
+    "license": "CC0",
+    "provider": "Poly Haven"
+  },
+  "passenger-minibus": {
+    "name": "Passenger Minibus",
+    "source": "https://mint.gg/free-3d-models/passenger-minibus",
+    "authors": "Mint",
+    "license": "CC0",
+    "provider": "Mint"
+  },
+  "pedestrian_overpass": {
+    "name": "Pedestrian Overpass",
+    "source": "https://polyhaven.com/a/pedestrian_overpass",
+    "authors": "Greg Zaal",
+    "coords": [
+      -26.13324253,
+      27.93746079
+    ],
+    "license": "CC0",
+    "provider": "Poly Haven"
+  },
+  "preller_drive": {
+    "name": "Preller Drive",
+    "source": "https://polyhaven.com/a/preller_drive",
+    "authors": "Greg Zaal",
+    "coords": [
+      -26.149102,
+      27.992005
+    ],
+    "license": "CC0",
+    "provider": "Poly Haven"
+  },
+  "red-hot-hatchback": {
+    "name": "Red Hot Hatchback",
+    "source": "https://mint.gg/free-3d-models/red-hot-hatchback",
+    "authors": "Mint",
+    "license": "CC0",
+    "provider": "Mint"
+  },
+  "rooftop_day": {
+    "name": "Rooftop Day",
+    "source": "https://polyhaven.com/a/rooftop_day",
+    "authors": "Greg Zaal",
+    "coords": [
+      -26.138543,
+      28.009178
+    ],
+    "license": "CC0",
+    "provider": "Poly Haven"
+  },
+  "rooftop_night": {
+    "name": "Rooftop Night",
+    "source": "https://polyhaven.com/a/rooftop_night",
+    "authors": "Greg Zaal",
+    "coords": [
+      -26.138736,
+      28.009162
+    ],
+    "license": "CC0",
+    "provider": "Poly Haven"
+  },
+  "silver-sedan-car": {
+    "name": "Silver Sedan Car",
+    "source": "https://mint.gg/free-3d-models/silver-sedan-car",
+    "authors": "Mint",
+    "license": "CC0",
+    "provider": "Mint"
+  },
+  "single-cab-pickup-truck": {
+    "name": "Single Cab Pickup Truck",
+    "source": "https://mint.gg/free-3d-models/single-cab-pickup-truck",
+    "authors": "Mint",
+    "license": "CC0",
+    "provider": "Mint"
+  },
+  "street_lamp_02": {
+    "name": "Street Lamp 02",
+    "source": "https://polyhaven.com/a/street_lamp_02",
+    "authors": "Josh Dean",
+    "coords": null,
+    "license": "CC0",
+    "provider": "Poly Haven"
+  },
+  "sunset_jhbcentral": {
+    "name": "Joburg Central Sunset",
+    "source": "https://polyhaven.com/a/sunset_jhbcentral",
+    "authors": "Greg Zaal, Dimitrios Savva",
+    "coords": [
+      -26.205388,
+      28.039787
+    ],
+    "license": "CC0",
+    "provider": "Poly Haven"
+  },
+  "three-lamp-traffic-light": {
+    "name": "Three Lamp Traffic Light",
+    "source": "https://mint.gg/free-3d-models/three-lamp-traffic-light",
+    "authors": "Mint",
+    "license": "CC0",
+    "provider": "Mint"
+  },
+  "wall-air-conditioner": {
+    "name": "Wall Air Conditioner",
+    "source": "https://mint.gg/free-3d-models/wall-air-conditioner",
+    "authors": "Mint",
+    "license": "CC0",
+    "provider": "Mint"
+  },
+  "water_manhole_cover": {
+    "name": "Water Manhole Cover",
+    "source": "https://polyhaven.com/a/water_manhole_cover",
+    "authors": "Raunox",
+    "coords": null,
+    "license": "CC0",
+    "provider": "Poly Haven"
+  },
+  "white-delivery-van": {
+    "name": "White Delivery Van",
+    "source": "https://mint.gg/free-3d-models/white-delivery-van",
+    "authors": "Mint",
+    "license": "CC0",
+    "provider": "Mint"
+  },
+  "brick_pavement_03": {
+    "name": "Brick Pavement 03",
+    "source": "https://polyhaven.com/a/brick_pavement_03",
+    "authors": "Charlotte Baglioni",
+    "coords": null,
+    "license": "CC0",
+    "provider": "Poly Haven"
+  },
+  "concrete_pavement_02": {
+    "name": "Concrete Pavement 02",
+    "source": "https://polyhaven.com/a/concrete_pavement_02",
+    "authors": "Charlotte Baglioni",
+    "coords": null,
+    "license": "CC0",
+    "provider": "Poly Haven"
+  },
+  "concrete_tile_facade": {
+    "name": "Concrete Tile Facade",
+    "source": "https://polyhaven.com/a/concrete_tile_facade",
+    "authors": "Charlotte Baglioni",
+    "coords": null,
+    "license": "CC0",
+    "provider": "Poly Haven"
+  },
+  "cracked_concrete_wall": {
+    "name": "Cracked Concrete Wall",
+    "source": "https://polyhaven.com/a/cracked_concrete_wall",
+    "authors": "Dimitrios Savva, Rico Cilliers",
+    "coords": null,
+    "license": "CC0",
+    "provider": "Poly Haven"
+  },
+  "road_damaged": {
+    "name": "Road Damaged",
+    "source": "https://polyhaven.com/a/road_damaged",
+    "authors": "Dimitrios Savva",
+    "coords": null,
+    "license": "CC0",
+    "provider": "Poly Haven"
+  },
+  "worn_asphalt": {
+    "name": "Worn Asphalt",
+    "source": "https://polyhaven.com/a/worn_asphalt",
+    "authors": "Amal Kumar",
+    "coords": null,
+    "license": "CC0",
+    "provider": "Poly Haven"
+  }
+}

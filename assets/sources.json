@@ -1,0 +1,22 @@
+{
+  "reference/Street_scene_in_Hillbrow.jpg": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Street_scene_in_Hillbrow.jpg/960px-Street_scene_in_Hillbrow.jpg",
+  "reference/Street_scene_in_Hillbrow,_Johannesburg,_South_Africa.jpg": "https://upload.wikimedia.org/wikipedia/commons/3/39/Street_scene_in_Hillbrow,_Johannesburg,_South_Africa.jpg",
+  "reference/Ponte_City_Apartments_Johannesburg.jpg": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Ponte_City_Apartments_Johannesburg.jpg/960px-Ponte_City_Apartments_Johannesburg.jpg",
+  "reference/Commissioner_Street,_Johannesburg.jpg": "https://upload.wikimedia.org/wikipedia/commons/1/12/Commissioner_Street,_Johannesburg.jpg",
+  "signs/SADC_road_sign_R2.svg": "https://upload.wikimedia.org/wikipedia/commons/a/a2/SADC_road_sign_R2.svg",
+  "reference/ferrari.glb": "https://raw.githubusercontent.com/mrdoob/three.js/r160/examples/models/gltf/ferrari.glb",
+  "cars/CarConcept.glb": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/CarConcept/glTF-Binary/CarConcept.glb",
+  "cars/LICENSE.md": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/CarConcept/LICENSE.md",
+  "cars/README.md": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/CarConcept/README.md",
+  "materials/asphalt_02_diff_1k.jpg": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_diff_1k.jpg",
+  "materials/asphalt_02_nor_gl_1k.jpg": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_nor_gl_1k.jpg",
+  "materials/asphalt_02_rough_1k.jpg": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_rough_1k.jpg",
+  "materials/concrete_wall_004_diff_1k.jpg": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_004/concrete_wall_004_diff_1k.jpg",
+  "materials/concrete_wall_004_nor_gl_1k.jpg": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_004/concrete_wall_004_nor_gl_1k.jpg",
+  "materials/concrete_wall_004_rough_1k.jpg": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_004/concrete_wall_004_rough_1k.jpg",
+  "materials/red_brick_03_diff_1k.jpg": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick_03/red_brick_03_diff_1k.jpg",
+  "materials/red_brick_03_nor_gl_1k.jpg": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick_03/red_brick_03_nor_gl_1k.jpg",
+  "materials/red_brick_03_rough_1k.jpg": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_brick_03/red_brick_03_rough_1k.jpg",
+  "lighting/pretville_street_1k.hdr": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/pretville_street_1k.hdr",
+  "cars/preview.jpg": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/CarConcept/screenshot/screenshot_Large.jpg"
+}

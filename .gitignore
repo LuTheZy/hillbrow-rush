@@ -1,0 +1,18 @@
+node_modules/
+graft/
+.playwright-mcp/
+
+# Local copies of earlier versions and packaged downloads
+backup-before-*/
+*.zip
+
+# Downloaded source models and photographs. Only the files that the build scripts read are kept.
+assets/collection/*
+!assets/collection/credits.json
+!assets/collection/files.json
+!assets/collection/sunset_jhbcentral.hdr
+!assets/collection/*_Diffuse.jpg
+!assets/collection/*_nor_gl.jpg
+!assets/collection/BMW/
+assets/collection/BMW/*
+!assets/collection/BMW/LICENSE.txt

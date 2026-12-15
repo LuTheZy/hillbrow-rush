@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hillbrow Rush</title>
+<style>
+:root{--red:#ff3b2f;--yellow:#ffd21f;--glass:#0f1217d9;--edge:max(20px,2.4vw)}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;height:100vh;background:#15181d;color:#fff;font:600 14px/1.35 Bahnschrift,"DIN Alternate","Arial Narrow",Arial,sans-serif;overflow:hidden;font-variant-numeric:tabular-nums;user-select:none}
+#view{display:block}
+body::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(#0b0d1180,transparent 17%,transparent 66%,#0b0d1199)}
+header,.left,.right,#notice,#data,#tune,#projection,.sheet{position:absolute;z-index:1}
+button{font:inherit;color:#fff;background:none;border:0;cursor:pointer}
+button:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
+
+header{top:20px;left:var(--edge);right:var(--edge);display:flex;justify-content:space-between;align-items:flex-start;gap:24px}
+h1{margin:0;font-size:clamp(21px,2.1vw,30px);line-height:1;font-style:italic;font-weight:700;white-space:nowrap}
+#hint{display:block;margin-top:7px;font-size:14px;color:#ffffffc7;text-shadow:0 1px 3px #000}
+#stations{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px}
+#stations button{padding:9px 15px;background:var(--glass);transform:skewX(-12deg);transition:background .15s}
+#stations button:hover{background:#39404b}
+#stations button.active{background:#fff;color:#15181d}
+#stations #gearbox.active{background:var(--red);color:#fff}
+
+.left{left:var(--edge);bottom:24px;width:clamp(170px,30vh,290px)}
+.frame{position:relative;border-radius:14px;overflow:hidden;border:2px solid #ffffffd9;box-shadow:0 8px 28px #0008}
+#map{display:block;width:100%;aspect-ratio:1/.82;cursor:pointer}
+.zoom{position:absolute;right:7px;bottom:7px;display:grid;gap:4px}
+.zoom button,.tools button{background:#15181de6;border-radius:7px}
+.zoom button{width:30px;height:30px;font-size:19px;line-height:1}
+.zoom button:hover,.tools button:hover{background:#4a525f}
+#run{display:block;margin-top:10px;font-size:21px;line-height:1.1;text-shadow:0 1px 4px #000}
+#trip{font-size:14px;color:var(--yellow);text-shadow:0 1px 3px #000}
+.times{margin-bottom:12px;padding:10px 14px;background:var(--glass);border-radius:10px}
+.times div{display:flex;justify-content:space-between;gap:16px;padding:2px 0}
+
+.right{right:var(--edge);bottom:18px;width:clamp(210px,39vh,370px);aspect-ratio:1}
+#dial{display:block;width:100%;height:100%}
+.right span{position:absolute;left:50%;transform:translate(-50%,-50%);white-space:nowrap}
+#gear{top:50%;font-size:clamp(25px,4.6vh,43px);line-height:1}
+#speed{top:76.5%;font-size:clamp(34px,6.7vh,63px);line-height:1;font-weight:700}
+#unit{top:86.5%;font-size:13px;color:#ffffffbd}
+#rpm{top:93%;font-size:13px;color:#ffffffbd}
+#gforce{position:absolute;right:calc(var(--edge) + clamp(210px,39vh,370px) + 14px);bottom:26px;z-index:1;font-size:13px;color:#ffffffbd;text-align:right;white-space:pre-line;text-shadow:0 1px 3px #000}
+
+#notice{top:21%;left:50%;transform:translateX(-50%) skewX(-12deg);padding:9px 22px;background:var(--red);font-size:20px;white-space:nowrap}
+#notice:empty{display:none}
+#title,#note,#talk,#skip,#count,#race,#bars{position:absolute;z-index:2;pointer-events:none}
+#title{inset:auto 0 24%;text-align:center;font-size:clamp(38px,7vw,104px);line-height:1;font-style:italic;font-weight:700;text-transform:uppercase;text-shadow:0 4px 26px #000c}
+#note{left:var(--edge);bottom:16%;font-size:clamp(17px,1.9vw,26px);text-shadow:0 1px 5px #000}
+#talk{left:50%;bottom:84px;transform:translateX(-50%);width:min(900px,86vw);text-align:center;font-size:clamp(17px,1.9vw,27px);line-height:1.3;text-shadow:0 1px 3px #000,0 0 14px #000}
+#speaker{display:block;font-size:.68em}
+#skip{display:none;right:var(--edge);bottom:14px;font-size:13px;color:#ffffffa8}
+#bars{display:none;inset:0;border:solid #000;border-width:11vh 0}
+body.film #bars,body.film #skip{display:block}body.film #talk{bottom:calc(11vh + 18px)}
+body.film header,body.film .left,body.film .right,body.film #gforce,body.film #projection,body.film #data,body.film #tune{display:none}
+body.film::after{display:none}
+body.film #credit{bottom:8px;z-index:3}
+#count{inset:26% 0 auto;text-align:center;font-size:clamp(80px,17vh,190px);line-height:1;font-style:italic;color:var(--yellow);text-shadow:0 5px 26px #000a}
+#race{display:none;top:92px;left:var(--edge);padding:12px 18px;background:var(--glass);border-radius:10px;align-items:center;gap:16px}
+body.racing #race{display:flex}#rank{font-size:46px;line-height:1;font-style:italic}#race span{display:block}#clock{font-size:22px;line-height:1.1}#gravy{color:var(--yellow)}
+#credit{position:absolute;z-index:1;left:50%;bottom:6px;transform:translateX(-50%);font-size:11px;color:#ffffffb0;text-shadow:0 1px 2px #000}
+#data{margin:0;top:92px;left:var(--edge);padding:14px 18px;background:var(--glass);border-radius:10px;font:13px/1.55 Consolas,monospace}
+#tune{right:var(--edge);top:92px;padding:16px 20px;background:var(--glass);border-radius:10px}
+#tune label{display:grid;grid-template-columns:80px 150px 44px;gap:10px;align-items:center;margin-top:8px}input{accent-color:var(--red);width:100%}
+
+.sheet{inset:0;z-index:5;display:grid;place-items:center;background:#0b0d11b8;padding:24px}
+.sheet section{background:#191c21;border-radius:16px;overflow:hidden;box-shadow:0 20px 70px #000a}
+.sheet h2{margin:0;font-size:24px;font-style:italic;line-height:1}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 18px;flex-wrap:wrap}
+.tools{display:flex;gap:6px;flex-wrap:wrap}.tools button{min-width:40px;height:40px;padding:0 14px;background:#323843}
+#atlasPanel section{display:flex;flex-direction:column;width:min(1080px,100%);height:100%}
+#atlas{flex:1;min-height:0;width:100%;cursor:crosshair;touch-action:none}
+#atlasPanel p{margin:0;padding:11px 18px;color:#ffffffc7}
+#graphics section{width:min(760px,100%);max-height:100%;overflow:auto}
+#graphics p{margin:0;padding:0 20px 8px;color:#ffffffa8}#presets .active{background:#fff;color:#15181d}
+#choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:4px 34px;padding:4px 20px 24px}
+#choices label{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:5px 0}
+select{font:inherit;color:#fff;background:#323843;border:0;border-radius:7px;padding:8px 10px}
+#fps{position:absolute;z-index:4;right:var(--edge);top:72px;font:13px Consolas,monospace;text-shadow:0 1px 2px #000;white-space:pre}
+#help section{width:min(720px,100%);max-height:100%;overflow:auto}
+nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:4px 34px;padding:4px 20px 24px}
+nav span{display:flex;justify-content:space-between;gap:12px;padding:6px 0;color:#ffffffd0}
+nav b{color:#fff;order:1;text-align:right}
+
+#projection{display:none;left:44%;top:42%;transform:translate(-50%,-50%);font:500 clamp(16px,3.1vh,36px) Arial;color:#f2ffffe6;text-shadow:0 0 3px #133844,0 0 7px #77f3ff88;pointer-events:none}
+body.driver #projection{display:block}#projection::after{content:" km/h";font-size:.52em}
+body.driver .right,body.driver #gforce{display:none}
+body.driver .left{width:clamp(140px,22vh,210px)}
+@media(max-width:900px){header{flex-direction:column;gap:12px}#stations{justify-content:flex-start}#stations button{padding:7px 11px;font-size:13px}#gforce{display:none}.left{width:min(38vw,30vh)}.right{width:min(44vw,39vh)}#rpm{display:none}}
+</style>
+<canvas id="view"></canvas>
+<div id="projection"></div>
+<header><div><h1>Hillbrow Rush</h1><span id="hint"></span></div>
+<div id="stations"><button id="helpButton" title="Controls (H)">Controls</button><button id="graphicsButton" title="Graphics (O)">Graphics</button><button id="gearbox" title="Switch automatic / manual (G)">G · AUTO</button></div></header>
+<div class="left">
+<div class="times"><div>0–100 km/h <b id="launch">—</b></div><div>402 m <b id="quarter">—</b></div><div>100–0 km/h <b id="stop">—</b></div><div>Turn radius <b id="radius">—</b></div></div>
+<div class="frame"><canvas id="map" title="Open map (N)"></canvas><div class="zoom"><button id="miniIn" aria-label="Zoom minimap in">+</button><button id="miniOut" aria-label="Zoom minimap out">−</button></div></div>
+<b id="run"></b><span id="trip"></span>
+</div>
+<div id="gforce"></div>
+<div class="right"><canvas id="dial"></canvas><span id="gear"></span><span id="speed">0</span><span id="unit">km/h</span><span id="rpm"></span></div>
+<pre hidden id="data"></pre><aside hidden id="tune"><b>Tuning</b> (changes restart the run)</aside><div id="notice">Loading X5…</div>
+<div class="sheet" id="atlasPanel" hidden><section><div class="bar"><h2>Map</h2><div class="tools"><button id="clearRoute" hidden>Clear waypoint</button><button id="findCar">Find car</button><button id="zoomOut" aria-label="Zoom out">−</button><button id="zoomIn" aria-label="Zoom in">+</button><button id="closeMap">Close</button></div></div>
+<canvas id="atlas"></canvas><p>Click to set a waypoint. Drag to move, scroll to zoom, right-click to clear.</p></section></div>
+<div id="bars"></div><div id="title"></div><div id="note"></div>
+<div id="talk"><b id="speaker"></b><span id="line"></span></div><div id="skip">Enter: next line · Esc: skip scene</div>
+<div id="count"></div>
+<div id="race"><b id="rank"></b><div><span id="clock"></span><span id="gap"></span><span id="stage"></span><span id="gravy"></span></div></div>
+<small id="credit" hidden>© OpenStreetMap contributors</small>
+<div id="fps" hidden></div>
+<div class="sheet" id="graphics" hidden><section><div class="bar"><h2>Graphics</h2><div class="tools" id="presets"></div><div class="tools"><button id="closeGraphics">Close</button></div></div>
+<p id="card"></p><div id="choices"></div></section></div>
+<div class="sheet" id="help" hidden><section><div class="bar"><h2>Controls</h2><div class="tools"><button id="closeHelp">Close</button></div></div>
+<nav><span><b id="driveKeys">WASD / arrows</b> Drive</span><span><b>↓ / S</b> Brake, hold to reverse</span><span><b>Space</b> Handbrake</span><span><b>G</b> Automatic or manual</span><span><b>V</b> Change camera</span><span><b>Q / E</b> Look left or right</span><span><b>C</b> Look back</span><span><b>N</b> Open map</span><span><b>+ / −</b> Zoom minimap</span><span><b>R</b> Reset car</span><span id="runKeys"><b>B</b> Benchmark run</span><span><b>L</b> Replay</span><span><b>U</b> Tuning</span><span><b>T</b> Live data</span><span><b>X</b> Export CSV</span><span><b>M</b> Sound</span><span><b>P</b> Pause</span><span><b>H</b> Show controls</span><span><b>O</b> Graphics settings</span></nav></section></div>
+<script src="three.min.js"></script><script src="x5-data.js"></script>
+<script src="x5.js"></script><script src="quality.js"></script><script src="ground.js"></script><script src="cockpit.js"></script>
+<script>if(inDistrict)$('credit').hidden=false
+if(inDistrict)document.write('<script src="district-data.js"><\/script><script src="crash.js"><\/script><script src="damage.js"><\/script><script src="terrain.js"><\/script><script src="streets.js"><\/script><script src="city-build.js"><\/script><script src="city-detail.js"><\/script><script src="traffic.js"><\/script><script src="crowd.js"><\/script><script src="district.js"><\/script>')</script>
+<script src="engine-data.js"></script><script src="engine.js"></script><script src="mission.js"></script><script src="hud.js"></script><script src="test-drive.js"></script></html>

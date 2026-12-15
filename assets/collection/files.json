@@ -1,0 +1,782 @@
+{
+  "1980s-boxy-hatchback.glb": {
+    "url": "https://cdn.mint.gg/owned-artifacts/b7d77d3a40a5574f8877c53729a4bf830fcf2022514a8b0c53bc6371c2f6c489",
+    "bytes": 1759720,
+    "sha256": "652124da100370f1b070d3c1836d2dce47b624a9fb1ca61502035bcd4b473308"
+  },
+  "1980s-boxy-hatchback.webp": {
+    "url": "https://mint.gg/free-3d-models/1980s-boxy-hatchback.webp",
+    "bytes": 11902,
+    "sha256": "91125646d63d240be9f23d415762add56e9899914d709e6b9985bdba24d7d5eb"
+  },
+  "1980s-boxy-sedan.glb": {
+    "url": "https://cdn.mint.gg/owned-artifacts/6dded84be505dbbd23abc4903f2f29f208f91e6af8d09ddb533382c1d571e8fb",
+    "bytes": 1885544,
+    "sha256": "b5964d0333eceb1c3388382fce8bc650c0cc7add3df2a7767340946fe75a04cb"
+  },
+  "1980s-boxy-sedan.webp": {
+    "url": "https://mint.gg/free-3d-models/1980s-boxy-sedan.webp",
+    "bytes": 7910,
+    "sha256": "553505451e2fee22ef2c1bdc7d712c6971099f5f47556a2a083f27a700a19119"
+  },
+  "1990s-compact-hatchback.glb": {
+    "url": "https://cdn.mint.gg/owned-artifacts/bd59d13c9e7caf47313380fb2a98ed60d5f507c396452c706faed7e25b0181c7",
+    "bytes": 1803740,
+    "sha256": "8b51aa67ae736701d294b80e26d67037588bbfdab22f2045f22e1843c445b731"
+  },
+  "1990s-compact-hatchback.webp": {
+    "url": "https://mint.gg/free-3d-models/1990s-compact-hatchback.webp",
+    "bytes": 11630,
+    "sha256": "a2c138ecd7b8de62840d7cae50d581684e1a377e44800419760ac724a27267f4"
+  },
+  "1990s-family-sedan.glb": {
+    "url": "https://cdn.mint.gg/owned-artifacts/9d427c92b969bace14d6a8feaa822a13d56051478535ccf874cef4186a0c63f4",
+    "bytes": 1791052,
+    "sha256": "b38959c8955f5516e85ba17e65804fd142ec3411a4f53934a5436e1536fa6328"
+  },
+  "1990s-family-sedan.webp": {
+    "url": "https://mint.gg/free-3d-models/1990s-family-sedan.webp",
+    "bytes": 9632,
+    "sha256": "3703a0fb7c344e874b2c9a9e2cdfd89729dcf6657ecb1e0f92535cf13856a50d"
+  },
+  "1990s-tuner-coupe.glb": {
+    "url": "https://cdn.mint.gg/owned-artifacts/3d80b817897f45fb03c0b2e40a1e98f76e46e3c38f81b7792763ccce1e07dd3d",
+    "bytes": 1946996,
+    "sha256": "4f8795e45a4b268aa040fbe0890b4b78e14be8ec601c79cb5f366c64ff8f22b7"
+  },
+  "1990s-tuner-coupe.webp": {
+    "url": "https://mint.gg/free-3d-models/1990s-tuner-coupe.webp",
+    "bytes": 14932,
+    "sha256": "7f0a6d431a49fad6a1ea17eead2110c1463018dc7282094141a03f769c5876dc"
+  },
+  "BMW/G05/README.md": {
+    "url": "https://raw.githubusercontent.com/bmwcarit/digital-car-3d/6261f53b5ac63c6686039d106fbbbfb693339d72/G05/README.md",
+    "bytes": 4459,
+    "sha256": "d7531aa327e709d2bc3929bee981c2c7d701da5b367a2ca4a1f92b0ed0f01feb"
+  },
+  "BMW/G05/meshes/Doors/O_G05_Doors_B.gltf": {
+    "url": "https://media.githubusercontent.com/media/bmwcarit/digital-car-3d/6261f53b5ac63c6686039d106fbbbfb693339d72/G05/meshes/Doors/O_G05_Doors_B.gltf",
+    "bytes": 6170528,
+    "sha256": "6b8694a7af88b6f57f11575c8569508a249b0f9a6060ba0ef3e30ac130b91592"
+  },
+  "BMW/G05/meshes/Doors/O_G05_Doors_F.gltf": {
+    "url": "https://media.githubusercontent.com/media/bmwcarit/digital-car-3d/6261f53b5ac63c6686039d106fbbbfb693339d72/G05/meshes/Doors/O_G05_Doors_F.gltf",
+    "bytes": 3593396,
+    "sha256": "245ff6fddeb786ac9b63b7ea54ccac2ac432d365ec24e50f3c1df66bcb1c0d1e"
+  },
+  "BMW/G05/meshes/Doors/O_G05_Tailgate.gltf": {
+    "url": "https://media.githubusercontent.com/media/bmwcarit/digital-car-3d/6261f53b5ac63c6686039d106fbbbfb693339d72/G05/meshes/Doors/O_G05_Tailgate.gltf",
+    "bytes": 3263190,
+    "sha256": "264094988b510984bfa5dd50659cc4328c1bc5be9746c31b86e2a72326bdd681"
+  },
+  "BMW/G05/meshes/Emblem/O_G05_Emblem.gltf": {
+    "url": "https://media.githubusercontent.com/media/bmwcarit/digital-car-3d/6261f53b5ac63c6686039d106fbbbfb693339d72/G05/meshes/Emblem/O_G05_Emblem.gltf",
+    "bytes": 31884,
+    "sha256": "e11caf53dd67bb0e8feaf29ce05cdc322f45f6227b7301e8d843f1f717a278f9"
+  },
+  "BMW/G05/meshes/Exterior/O_G05_Exterior_Paint.gltf": {
+    "url": "https://media.githubusercontent.com/media/bmwcarit/digital-car-3d/6261f53b5ac63c6686039d106fbbbfb693339d72/G05/meshes/Exterior/O_G05_Exterior_Paint.gltf",
+    "bytes": 3618392,
+    "sha256": "3574495f09e841ef92b663e47f241b372f17f75d2c2a98e0885e44c2038d49e6"
+  },
+  "BMW/G05/meshes/Exterior/O_G05_Exterior_non-Paint.gltf": {
+    "url": "https://media.githubusercontent.com/media/bmwcarit/digital-car-3d/6261f53b5ac63c6686039d106fbbbfb693339d72/G05/meshes/Exterior/O_G05_Exterior_non-Paint.gltf",
+    "bytes": 10331004,
+    "sha256": "ed4cd39eb83274897b75d7bb1b47c640f848b1aa591445dc95d2a0602bc36d29"
+  },
+  "BMW/G05/meshes/Exterior/O_G05_Headlights.gltf": {
+    "url": "https://media.githubusercontent.com/media/bmwcarit/digital-car-3d/6261f53b5ac63c6686039d106fbbbfb693339d72/G05/meshes/Exterior/O_G05_Headlights.gltf",
+    "bytes": 1168484,
+    "sha256": "2ad4eae379678f279ffd9bb0d5f45c1a0cca8b0ac009b95c9d6d14c0cfab8cb4"
+  },
+  "BMW/G05/meshes/Exterior/O_G05_Hood.gltf": {
+    "url": "https://media.githubusercontent.com/media/bmwcarit/digital-car-3d/6261f53b5ac63c6686039d106fbbbfb693339d72/G05/meshes/Exterior/O_G05_Hood.gltf",
+    "bytes": 358728,
+    "sha256": "302d499e75b962ed26ed9d130e6e543a7b0f6936914cc3a040961891c5889a56"
+  },
+  "BMW/G05/meshes/Exterior/O_G05_Taillights.gltf": {
+    "url": "https://media.githubusercontent.com/media/bmwcarit/digital-car-3d/6261f53b5ac63c6686039d106fbbbfb693339d72/G05/meshes/Exterior/O_G05_Taillights.gltf",
+    "bytes": 1155587,
+    "sha256": "db0edff84b4a10455d19c1c58834bc12f01f9224d679b52feb2b4fa4c0f5ca78"
+  },
+  "BMW/G05/meshes/Interior/O_G05_Interior_Color.gltf": {
+    "url": "https://media.githubusercontent.com/media/bmwcarit/digital-car-3d/6261f53b5ac63c6686039d106fbbbfb693339d72/G05/meshes/Interior/O_G05_Interior_Color.gltf",
+    "bytes": 6050021,
+    "sha256": "cbe2e135580988137bc4c9d58bab37c547c891b52d0e38db4105763a623529c6"
+  },
+  "BMW/G05/meshes/Interior/O_G05_Interior_non-Color.gltf": {
+    "url": "https://media.githubusercontent.com/media/bmwcarit/digital-car-3d/6261f53b5ac63c6686039d106fbbbfb693339d72/G05/meshes/Interior/O_G05_Interior_non-Color.gltf",
+    "bytes": 2156483,
+    "sha256": "68e9428e65b9721b359d56f7d7b246e147263bb72f2329c1b6742ae5cab6e531"
+  },
+  "BMW/G05/meshes/Interior/O_G05_Seats.gltf": {
+    "url": "https://media.githubusercontent.com/media/bmwcarit/digital-car-3d/6261f53b5ac63c6686039d106fbbbfb693339d72/G05/meshes/Interior/O_G05_Seats.gltf",
+    "bytes": 1720743,
+    "sha256": "c190a5a652653958ae2303373b5e91b4aede95ace8be401d4b238f5f2c9ef4da"
+  },
+  "BMW/G05/meshes/Interior/O_G05_SteeringWheel.gltf": {
+    "url": "https://media.githubusercontent.com/media/bmwcarit/digital-car-3d/6261f53b5ac63c6686039d106fbbbfb693339d72/G05/meshes/Interior/O_G05_SteeringWheel.gltf",
+    "bytes": 617319,
+    "sha256": "6f153e9b9095d48d9b0ba19f4057d0f8a1fa00895d64061c1caf28ce7f0299f0"
+  },
+  "BMW/G05/meshes/LicensePlates/O_G05_LicensePlates.gltf": {
+    "url": "https://media.githubusercontent.com/media/bmwcarit/digital-car-3d/6261f53b5ac63c6686039d106fbbbfb693339d72/G05/meshes/LicensePlates/O_G05_LicensePlates.gltf",
+    "bytes": 70177,
+    "sha256": "025a8d400c66b54ff4ed800fce681a28665ff8c46844bf3ebf6952653a500c42"
+  },
+  "BMW/G05/meshes/Wheels/O_G05_Wheels.gltf": {
+    "url": "https://media.githubusercontent.com/media/bmwcarit/digital-car-3d/6261f53b5ac63c6686039d106fbbbfb693339d72/G05/meshes/Wheels/O_G05_Wheels.gltf",
+    "bytes": 1325357,
+    "sha256": "9d0223cf8f1b69f4574b54fc88aef6debe570ae1b288760c41f0988f93d3aeca"
+  },
+  "BMW/LICENSE.txt": {
+    "url": "https://raw.githubusercontent.com/bmwcarit/digital-car-3d/6261f53b5ac63c6686039d106fbbbfb693339d72/LICENSE.txt",
+    "bytes": 18656,
+    "sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+  },
+  "BMW/README.md": {
+    "url": "https://raw.githubusercontent.com/bmwcarit/digital-car-3d/6261f53b5ac63c6686039d106fbbbfb693339d72/README.md",
+    "bytes": 707,
+    "sha256": "e6a1564578a9b61acb554696ca8b9d3b6a8dfb27bc2485d9a4917278e0c016a3"
+  },
+  "blue-rally-hatchback.glb": {
+    "url": "https://cdn.mint.gg/owned-artifacts/e64832539ba16fa9f1edae6024bb063892459e462452ea2b62ae781e7a4f2c70",
+    "bytes": 1926460,
+    "sha256": "2fe66039150f9ecd3d5d4d399ae1dd181fe3b05e5775837cf111936549ea3c7c"
+  },
+  "blue-rally-hatchback.webp": {
+    "url": "https://mint.gg/free-3d-models/blue-rally-hatchback.webp",
+    "bytes": 13706,
+    "sha256": "a838c414fa8acbed5fc144a55a5b869b8b5347fe53fe198ec8807551ccaacba1"
+  },
+  "brick_pavement_03_Diffuse.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_pavement_03/brick_pavement_03_diff_1k.jpg",
+    "bytes": 747716,
+    "sha256": "e318710f1e302187f7da56fd83417dbb6ab67a893c6282e623c54e9bf18528ce"
+  },
+  "brick_pavement_03_Rough.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_pavement_03/brick_pavement_03_rough_1k.jpg",
+    "bytes": 169141,
+    "sha256": "fea4ffa103de72285c1abd172db8dfec20e359b3e65cecd07d65c552b47a8e77"
+  },
+  "brick_pavement_03_nor_gl.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_pavement_03/brick_pavement_03_nor_gl_1k.jpg",
+    "bytes": 979242,
+    "sha256": "2ee64837b303853dc45320d5158d721749026a0b5a1a35a1b5608d25a592b767"
+  },
+  "cast-iron-storm-drain-grate.glb": {
+    "url": "https://cdn.mint.gg/owned-artifacts/0dd24401914e923d9bbb23ac5624e2adf7ba6a44db8067b33478dcd6b868f266",
+    "bytes": 2052628,
+    "sha256": "46fab1e695dac751773470879083ffee9843e3e70fb36b54f5fa462b89554e74"
+  },
+  "cast-iron-storm-drain-grate.webp": {
+    "url": "https://mint.gg/free-3d-models/cast-iron-storm-drain-grate.webp",
+    "bytes": 12154,
+    "sha256": "2708cf2820313b2e2e190396739c652c0b8b73d05a09e607df40a331edf0152a"
+  },
+  "concrete_pavement_02_Diffuse.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_pavement_02/concrete_pavement_02_diff_1k.jpg",
+    "bytes": 1052909,
+    "sha256": "e129ee6b59b6ed7f65b4c4c5ba9eb583d13d040ec26bef5d5d4e0080fe342e7a"
+  },
+  "concrete_pavement_02_Rough.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_pavement_02/concrete_pavement_02_rough_1k.jpg",
+    "bytes": 541803,
+    "sha256": "966ee3d1a6d343e5e72d5536fde7c04ecd32e6e95efc879a102effc527f5b679"
+  },
+  "concrete_pavement_02_nor_gl.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_pavement_02/concrete_pavement_02_nor_gl_1k.jpg",
+    "bytes": 1212387,
+    "sha256": "26c09320b3373da7f55edb8165562f16d36c07161c9c715787a09daf5910450c"
+  },
+  "concrete_road_barrier/concrete_road_barrier.bin": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/concrete_road_barrier/concrete_road_barrier.bin",
+    "bytes": 1374016,
+    "sha256": "64a4f9bc6e4af64d714a252c3c13428c430a60569deba3d52ca6b7dd3aa70d8c"
+  },
+  "concrete_road_barrier/concrete_road_barrier.gltf": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/concrete_road_barrier/concrete_road_barrier_1k.gltf",
+    "bytes": 2868,
+    "sha256": "c371e87d303fff3f0c9fbe88520f7837514364e5c66aac3244e115ffa673d061"
+  },
+  "concrete_road_barrier/textures/concrete_road_barrier_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/concrete_road_barrier/concrete_road_barrier_arm_1k.jpg",
+    "bytes": 619502,
+    "sha256": "b940847648012f2db8c24b16e07ad1e39b3bd33ea493203364deca209606e4b4"
+  },
+  "concrete_road_barrier/textures/concrete_road_barrier_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/concrete_road_barrier/concrete_road_barrier_diff_1k.jpg",
+    "bytes": 792641,
+    "sha256": "88b2d79829ffec7b11ac4d9c8554328f30b665d2c17f634197fde4f1ca8696fe"
+  },
+  "concrete_road_barrier/textures/concrete_road_barrier_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/concrete_road_barrier/concrete_road_barrier_nor_gl_1k.jpg",
+    "bytes": 961760,
+    "sha256": "c1072f51ff5c3d7158f0fbb0aa26e82b816b745b9f03639c4816832af2b37c52"
+  },
+  "concrete_tile_facade_Diffuse.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_tile_facade/concrete_tile_facade_diff_1k.jpg",
+    "bytes": 625160,
+    "sha256": "5ee9dbcaf3351b3d8193a5bd9e024adb484a078a60acf90eb240f7aaae1b53cd"
+  },
+  "concrete_tile_facade_Rough.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_tile_facade/concrete_tile_facade_rough_1k.jpg",
+    "bytes": 336419,
+    "sha256": "4b59a6267c5301b61ad9c4498a9a09eaced6d448f1e503164f8b9cbf2408a62e"
+  },
+  "concrete_tile_facade_nor_gl.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_tile_facade/concrete_tile_facade_nor_gl_1k.jpg",
+    "bytes": 936569,
+    "sha256": "a11ac18036dac0a5a548552a3d859ddec778d4f1eb82e051b5169379125fd987"
+  },
+  "covered_car/covered_car.bin": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/covered_car/covered_car.bin",
+    "bytes": 394464,
+    "sha256": "dcbd7bf82d415e30d02c3e7056013b44729de7b712868b5ab9bf29f2b3b8bc57"
+  },
+  "covered_car/covered_car.gltf": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/covered_car/covered_car_1k.gltf",
+    "bytes": 9687,
+    "sha256": "80b210b08673833a8085812b9ee71286213b2af92654886e5a1a368977265aa7"
+  },
+  "covered_car/textures/covered_car_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/covered_car/covered_car_arm_1k.jpg",
+    "bytes": 745781,
+    "sha256": "e77f73234311701dd8088ec572e61d4ec7838bd28e9ea13ffe5e28f79da8e085"
+  },
+  "covered_car/textures/covered_car_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/covered_car/covered_car_diff_1k.jpg",
+    "bytes": 558004,
+    "sha256": "c4616a5c7c1327e4bc127b600e59d9dcb2123f8926f1570a1ca4a068d97f4d34"
+  },
+  "covered_car/textures/covered_car_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/covered_car/covered_car_nor_gl_1k.jpg",
+    "bytes": 641340,
+    "sha256": "6769694abe28c53e5c35ad1cefdd462b56416e7d89a6bcf5a9d9f6c922b46d05"
+  },
+  "cracked_concrete_wall_Diffuse.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cracked_concrete_wall/cracked_concrete_wall_diff_1k.jpg",
+    "bytes": 1073985,
+    "sha256": "f910cbaff5a0fbd778a8c41947ac826f2313e70e9b4077bc39221a417fa8d5b4"
+  },
+  "cracked_concrete_wall_Rough.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cracked_concrete_wall/cracked_concrete_wall_rough_1k.jpg",
+    "bytes": 591307,
+    "sha256": "0f18937de6a05b34797d2ddaac5a3996e922696431161d312b7304ac1b110312"
+  },
+  "cracked_concrete_wall_nor_gl.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cracked_concrete_wall/cracked_concrete_wall_nor_gl_1k.jpg",
+    "bytes": 950747,
+    "sha256": "d247bdc21f3d37eb514d058aaa3c2193a6955d12191d1190cedf5285985f8604"
+  },
+  "drift-sedan.glb": {
+    "url": "https://cdn.mint.gg/owned-artifacts/495f3c9bf3c505d59c74d64dcfb11f2864bf28befeef77b4efad1705df8cfc01",
+    "bytes": 1956544,
+    "sha256": "bae9511c3dc86f4270ba5fbec7241bb0378932434387e3f764675e1124411353"
+  },
+  "drift-sedan.webp": {
+    "url": "https://mint.gg/free-3d-models/drift-sedan.webp",
+    "bytes": 8888,
+    "sha256": "c2fcdd8e3e78fa0551ead1d39e57987e6cdc140c68b3a1c10ece8768c54b505f"
+  },
+  "fire_hydrant/fire_hydrant.bin": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/fire_hydrant/fire_hydrant.bin",
+    "bytes": 1928772,
+    "sha256": "a3c7ed023bc4aff190902764326e7f83ae1a108f6bac2a1b637c38a8e03eb516"
+  },
+  "fire_hydrant/fire_hydrant.gltf": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/fire_hydrant/fire_hydrant_1k.gltf",
+    "bytes": 20926,
+    "sha256": "aaca81b2904e6e5f1fb10a854c7b9a921232624387d1f8757b5c6bdaedcd9eb0"
+  },
+  "fire_hydrant/textures/fire_hydrant_aged_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fire_hydrant/fire_hydrant_aged_arm_1k.jpg",
+    "bytes": 665642,
+    "sha256": "9c46b014735a4e8df5a80e4c030ddb321c9aeaa715ad4ea3eb60e6f0909c9d0a"
+  },
+  "fire_hydrant/textures/fire_hydrant_aged_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fire_hydrant/fire_hydrant_aged_diff_1k.jpg",
+    "bytes": 629331,
+    "sha256": "3198cabcaf5107e59109bd07dfe8e4c87b3f0533173d10fafdaf86f8024a291e"
+  },
+  "fire_hydrant/textures/fire_hydrant_aged_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fire_hydrant/fire_hydrant_aged_nor_gl_1k.jpg",
+    "bytes": 543768,
+    "sha256": "6fadc78fd5d696bf594ff021aaf93a0c6aced761830f9aa6971c51b17c869c35"
+  },
+  "fire_hydrant/textures/fire_hydrant_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fire_hydrant/fire_hydrant_arm_1k.jpg",
+    "bytes": 671743,
+    "sha256": "d15bf8fc6389ae48a1060a38057c2093469e62f585c8033d300b80af81d40f9d"
+  },
+  "fire_hydrant/textures/fire_hydrant_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fire_hydrant/fire_hydrant_diff_1k.jpg",
+    "bytes": 570746,
+    "sha256": "a3d0b8b6fcd8a39c8d5067f8ef95e3290053131887398f89baf57c1f8d24ab45"
+  },
+  "fire_hydrant/textures/fire_hydrant_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fire_hydrant/fire_hydrant_nor_gl_1k.jpg",
+    "bytes": 490552,
+    "sha256": "f6786775276c7b48f0582fdd7c43984b63b15b7a8e0ea0e2f2af8cdab98c06d7"
+  },
+  "green-metal-dumpster.glb": {
+    "url": "https://cdn.mint.gg/owned-artifacts/ff1b25abc37cfe440878de4a4a06695f2f9c311c59664eb63d0ebc66a59f9b96",
+    "bytes": 1668684,
+    "sha256": "200dafa04ebeae340a0533c9ee15c466f161d39ca782c3c0a670b93d599ec459"
+  },
+  "green-metal-dumpster.webp": {
+    "url": "https://mint.gg/free-3d-models/green-metal-dumpster.webp",
+    "bytes": 10166,
+    "sha256": "ef6a632c629217d922c1efe8b2a439dac3f12f740787268d4378509b112cb7f4"
+  },
+  "highway_bridge_sunset.hdr": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/highway_bridge_sunset_2k.hdr",
+    "bytes": 5781365,
+    "sha256": "7f4e31bb09ac12d481f437aaf0ebb5c3544e641724964e9c88e25a5c488c137b"
+  },
+  "modular_electricity_poles/modular_electricity_poles.bin": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modular_electricity_poles/modular_electricity_poles.bin",
+    "bytes": 7215652,
+    "sha256": "143bc8cd007674c74a6bac784a24fd4181234c07498b3a2bbdbf6abcd8a5897f"
+  },
+  "modular_electricity_poles/modular_electricity_poles.gltf": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_electricity_poles/modular_electricity_poles_1k.gltf",
+    "bytes": 149324,
+    "sha256": "2032fb781809021258ceeb22f163bd9ddca2a9186173ed99ee61130dbb808c62"
+  },
+  "modular_electricity_poles/textures/modular_electricity_poles_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_electricity_poles/modular_electricity_poles_arm_1k.jpg",
+    "bytes": 748382,
+    "sha256": "4765dd2e76a1191b271b2fb1c93354fe3b9cb12a323bafd7f1661effe88fc441"
+  },
+  "modular_electricity_poles/textures/modular_electricity_poles_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_electricity_poles/modular_electricity_poles_diff_1k.jpg",
+    "bytes": 658915,
+    "sha256": "da86d0fc97683a99fc2670f8b889b9632dd6da05e9c042c40cc7bf9e4d0b0104"
+  },
+  "modular_electricity_poles/textures/modular_electricity_poles_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_electricity_poles/modular_electricity_poles_nor_gl_1k.jpg",
+    "bytes": 931236,
+    "sha256": "7c77d694c898139a82a66543e33748b4ab7b1f7cf456cdd453d5509810ae238a"
+  },
+  "modular_electricity_poles/textures/modular_electricity_poles_pieces_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_electricity_poles/modular_electricity_poles_pieces_arm_1k.jpg",
+    "bytes": 1052303,
+    "sha256": "4648fab787b80889e54ea90e79fcb3de4c644729c16b8616ae79707b3e5515dd"
+  },
+  "modular_electricity_poles/textures/modular_electricity_poles_pieces_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_electricity_poles/modular_electricity_poles_pieces_diff_1k.jpg",
+    "bytes": 802771,
+    "sha256": "c681efa29ce6b28eb3377cfcdb35d1c88a9265189920e9979419d2d5b4086c1d"
+  },
+  "modular_electricity_poles/textures/modular_electricity_poles_pieces_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_electricity_poles/modular_electricity_poles_pieces_nor_gl_1k.jpg",
+    "bytes": 865048,
+    "sha256": "c78ec7efc67caebc9d43c1c29e5d3972c23bf17e865267cc3acb793774125caa"
+  },
+  "modular_factory_facade/modular_factory_facade.bin": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modular_factory_facade/modular_factory_facade.bin",
+    "bytes": 6269260,
+    "sha256": "12702fb065a838695e0621e1aac3947af92d32c439fb965c8b0563ad691fed70"
+  },
+  "modular_factory_facade/modular_factory_facade.gltf": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_factory_facade/modular_factory_facade_1k.gltf",
+    "bytes": 372666,
+    "sha256": "41ff58b722f9cb3e9db8bcacae3163946603ae99a1d42bb6f9045d7c4ec0f179"
+  },
+  "modular_factory_facade/textures/modular_factory_facade_brick_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_brick_arm_1k.jpg",
+    "bytes": 726245,
+    "sha256": "322cba4e6b03e39fa2a57335deddfbda6d819f8b29b108b9000790ded99b0d95"
+  },
+  "modular_factory_facade/textures/modular_factory_facade_brick_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_brick_diff_1k.jpg",
+    "bytes": 1115986,
+    "sha256": "852b01c61efc07fd8e60e59767657ef51112bf65f5eaf184f02c27ea5170582d"
+  },
+  "modular_factory_facade/textures/modular_factory_facade_brick_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_brick_nor_gl_1k.jpg",
+    "bytes": 1052229,
+    "sha256": "1168796e949c5ce3957142e86bce1d09531466aaea90dc46cbc3f3225cbdd78e"
+  },
+  "modular_factory_facade/textures/modular_factory_facade_doors_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_doors_arm_1k.jpg",
+    "bytes": 723782,
+    "sha256": "794b16de5bd2aae6431fd8aee7b10b3b1095bbe89b233a158a1e031e0a27c4e3"
+  },
+  "modular_factory_facade/textures/modular_factory_facade_doors_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_doors_diff_1k.jpg",
+    "bytes": 570733,
+    "sha256": "157b59b9d1c929e51e2747f4f9481389743acba539308cecbb98c17294b6c7e1"
+  },
+  "modular_factory_facade/textures/modular_factory_facade_doors_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_doors_nor_gl_1k.jpg",
+    "bytes": 488916,
+    "sha256": "1e3bdff6d4b30cb26e901d6d14e42d398aeacfb46767900404eb38ec5ba016dc"
+  },
+  "modular_factory_facade/textures/modular_factory_facade_garage_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_garage_arm_1k.jpg",
+    "bytes": 682331,
+    "sha256": "a72cfa9020a0a7aad2476b2ceb3c60dc21ac69d4e9026dcddc82710e6784b40f"
+  },
+  "modular_factory_facade/textures/modular_factory_facade_garage_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_garage_diff_1k.jpg",
+    "bytes": 588149,
+    "sha256": "d1cf6239c7364900b02279600937a4c9bf0a21d315efabf18f16d5637020e39f"
+  },
+  "modular_factory_facade/textures/modular_factory_facade_garage_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_garage_nor_gl_1k.jpg",
+    "bytes": 752068,
+    "sha256": "e8ac6265622fb8c8df454ae02a75746bc37ded0d4533dbe65fa275d0e40f28ba"
+  },
+  "modular_factory_facade/textures/modular_factory_facade_trim_01_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_trim_01_arm_1k.jpg",
+    "bytes": 733418,
+    "sha256": "0ab1657c75a9b5beb3d5552adfafccdd5174c391f20ccd6c0b41939c1a8bfe3f"
+  },
+  "modular_factory_facade/textures/modular_factory_facade_trim_01_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_trim_01_diff_1k.jpg",
+    "bytes": 617348,
+    "sha256": "beff49832938c5493a4b5bbb82eeabd138c29c6523e5228e006f702859bbc87f"
+  },
+  "modular_factory_facade/textures/modular_factory_facade_trim_01_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_trim_01_nor_gl_1k.jpg",
+    "bytes": 827556,
+    "sha256": "05441cf545c9d5f6786cd191e9b3b627668b1176e155d1fae7fbe28f6a8d3802"
+  },
+  "modular_factory_facade/textures/modular_factory_facade_windows_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_windows_arm_1k.jpg",
+    "bytes": 873236,
+    "sha256": "7bfc0d579188dd88bb2d8962ae81402e6ccabff244709e68ba3be4cc5d500d0d"
+  },
+  "modular_factory_facade/textures/modular_factory_facade_windows_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_windows_diff_1k.jpg",
+    "bytes": 619613,
+    "sha256": "d361dacbd23095dacf1d82eb5a509a305c44b007f8adfb221dc2e5efe56180e0"
+  },
+  "modular_factory_facade/textures/modular_factory_facade_windows_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_windows_nor_gl_1k.jpg",
+    "bytes": 612643,
+    "sha256": "4dc9e4a6b97d5384849faeebca87eae9f6736664971c6c10a41fc19bd01fc106"
+  },
+  "modular_street_seating/modular_street_seating.bin": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/modular_street_seating/modular_street_seating.bin",
+    "bytes": 977224,
+    "sha256": "968558aa808b6cf74783b375d32a346a4de2ce9c118c0f17fba24c6999f03547"
+  },
+  "modular_street_seating/modular_street_seating.gltf": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_street_seating/modular_street_seating_1k.gltf",
+    "bytes": 29629,
+    "sha256": "ae0c5b89927446dd3c3dc8fc021c5a6042448b785f340affaa132307d8a7b18d"
+  },
+  "modular_street_seating/textures/modular_street_seating_armrests_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_street_seating/modular_street_seating_armrests_arm_1k.jpg",
+    "bytes": 622643,
+    "sha256": "0016585de0b1d3accd9b204f912e76e03385901410e02e5c8dd3186333ff882f"
+  },
+  "modular_street_seating/textures/modular_street_seating_armrests_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_street_seating/modular_street_seating_armrests_diff_1k.jpg",
+    "bytes": 612860,
+    "sha256": "1df79fcf237bcca5dcbd6af8e283e775125e723d2782dee3184550564905990f"
+  },
+  "modular_street_seating/textures/modular_street_seating_armrests_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_street_seating/modular_street_seating_armrests_nor_gl_1k.jpg",
+    "bytes": 324073,
+    "sha256": "1625c7492bfdc6fb97a49a09e5f958bfc62d46b7fc97bdcda97ba83fc13f18c4"
+  },
+  "modular_street_seating/textures/modular_street_seating_connectors_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_street_seating/modular_street_seating_connectors_arm_1k.jpg",
+    "bytes": 591917,
+    "sha256": "30af91ae8f610ce5ffc15289005b1e6eaf7e904048ad7cd129dcd6e68163512c"
+  },
+  "modular_street_seating/textures/modular_street_seating_connectors_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_street_seating/modular_street_seating_connectors_diff_1k.jpg",
+    "bytes": 212785,
+    "sha256": "0b869d0b8d85d89e79fdb74794a45532b64b32221272c3777089730ca9097003"
+  },
+  "modular_street_seating/textures/modular_street_seating_connectors_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_street_seating/modular_street_seating_connectors_nor_gl_1k.jpg",
+    "bytes": 398150,
+    "sha256": "1debc33dce0a35acee944281a712b90ce3ba0a1914e0d30201dc45e4639ecd28"
+  },
+  "modular_street_seating/textures/modular_street_seating_supports_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_street_seating/modular_street_seating_supports_arm_1k.jpg",
+    "bytes": 734095,
+    "sha256": "8dbdaf063699c6d81319a9f0ac2fa5997236981fa703103fdadb008570df8de2"
+  },
+  "modular_street_seating/textures/modular_street_seating_supports_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_street_seating/modular_street_seating_supports_diff_1k.jpg",
+    "bytes": 721380,
+    "sha256": "3d2dc8a4ac499b540445be6277a1fa7c84fb7cdbf0fbe04d9738d806393393e4"
+  },
+  "modular_street_seating/textures/modular_street_seating_supports_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_street_seating/modular_street_seating_supports_nor_gl_1k.jpg",
+    "bytes": 477177,
+    "sha256": "5396d42fc24e0bf0e038767dc0548c4562b359930a9f8ade61897d18192ec929"
+  },
+  "modular_street_seating/textures/modular_street_seating_timber_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_street_seating/modular_street_seating_timber_arm_1k.jpg",
+    "bytes": 762344,
+    "sha256": "07b108f3c6ee8afe56c9c23592d48f80344992bd0512080a1cc2bf37e7c7cb84"
+  },
+  "modular_street_seating/textures/modular_street_seating_timber_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_street_seating/modular_street_seating_timber_diff_1k.jpg",
+    "bytes": 596026,
+    "sha256": "2dce35474445e91743ec1e5a1ffbc405cdd3b7ec94be945d93d684e23e127be3"
+  },
+  "modular_street_seating/textures/modular_street_seating_timber_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_street_seating/modular_street_seating_timber_nor_gl_1k.jpg",
+    "bytes": 557669,
+    "sha256": "b7d0fff50ca56f12a3ebc3056c0c8104be84efce118a38094608d8e15af27d9a"
+  },
+  "modular_urban_apartments_facade/modular_urban_apartments_facade.bin": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modular_urban_apartments_facade/modular_urban_apartments_facade.bin",
+    "bytes": 8168772,
+    "sha256": "f041e71b6bd31864f20dd64d3a82519454a603c300686161e0349ff44f838bf2"
+  },
+  "modular_urban_apartments_facade/modular_urban_apartments_facade.gltf": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_1k.gltf",
+    "bytes": 270799,
+    "sha256": "1a5a17dffd27fb9e1236dea7e51c4e0393a9d88ed0885a0621e67a37f80b27eb"
+  },
+  "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_objects_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_objects_arm_1k.jpg",
+    "bytes": 790231,
+    "sha256": "16c23388d22461b5fc8f2a879e5549bc1591d99e0da4f0c057fe2a49c458da38"
+  },
+  "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_objects_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_objects_diff_1k.jpg",
+    "bytes": 576336,
+    "sha256": "038083f96e63d92e6a30685f1a7f5b5b01a6448118dfecd6ed364d31088db7df"
+  },
+  "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_objects_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_objects_nor_gl_1k.jpg",
+    "bytes": 544638,
+    "sha256": "e5bac0355cbacb09d4400398f7e5f159624fb0519d5c007b639da75e59137030"
+  },
+  "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_plaster_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_plaster_arm_1k.jpg",
+    "bytes": 533411,
+    "sha256": "71c2ab6cfe97411f0111e99658b88cd22946abc96a3ed67051e06dab8dde5cb8"
+  },
+  "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_plaster_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_plaster_diff_1k.jpg",
+    "bytes": 519200,
+    "sha256": "aac6cb79d9a3f73ad360077a439e1b81b1e919d6ace658a27225b20858bcad3c"
+  },
+  "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_plaster_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_plaster_nor_gl_1k.jpg",
+    "bytes": 1003277,
+    "sha256": "79cebca9b98dcb62efc5474a2d236c98a34b7260b58a65db24e501acf60de66c"
+  },
+  "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_01_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_01_arm_1k.jpg",
+    "bytes": 651756,
+    "sha256": "b3fe0aa9389d827afa4a29e15842209a6d8dadb86eca9a0b462c2c9fe4f58987"
+  },
+  "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_01_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_01_diff_1k.jpg",
+    "bytes": 553769,
+    "sha256": "62510c9e167363da1ff101b03d0c7705c74cb0e20bb02fc7bc0596f9da26ac8c"
+  },
+  "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_01_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_01_nor_gl_1k.jpg",
+    "bytes": 850037,
+    "sha256": "65cf274a67914590329b67eb6d926377d5aa45fa326afb91caa8781a30c99160"
+  },
+  "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_02_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_02_arm_1k.jpg",
+    "bytes": 706292,
+    "sha256": "45a49a17b19b7d579237ec343b56ebee79ce1b06cb9d1179af8609d64ee1c27f"
+  },
+  "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_02_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_02_diff_1k.jpg",
+    "bytes": 499399,
+    "sha256": "10097392fa107eb3723fff229f1f9522dedd2f91e4bdc3eaac884325d42ddf8e"
+  },
+  "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_02_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_02_nor_gl_1k.jpg",
+    "bytes": 820776,
+    "sha256": "8a87d143725ec32951061b55935ffcef426755b0d11236d93e8b18cf94612498"
+  },
+  "passenger-minibus.glb": {
+    "url": "https://cdn.mint.gg/owned-artifacts/d5ed252d5266c47c8040d65b7b82014cf98abe9dc535b2e647331df6b4ce11fa",
+    "bytes": 1854668,
+    "sha256": "174555eff49b38d7be63762e3495e04db1285c9a7d6745355cf30516327f0b9b"
+  },
+  "passenger-minibus.webp": {
+    "url": "https://mint.gg/free-3d-models/passenger-minibus.webp",
+    "bytes": 11798,
+    "sha256": "12eba60d81491002456044f39e636b015ba9bc05b53762c845c9300577e29b8f"
+  },
+  "pedestrian_overpass.hdr": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/pedestrian_overpass_2k.hdr",
+    "bytes": 6202455,
+    "sha256": "24a058449eddc84ce6af4bbb33b5fde6fceefc9213f13379785b277c381954f5"
+  },
+  "preller_drive.hdr": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/preller_drive_2k.hdr",
+    "bytes": 7405684,
+    "sha256": "893aaf47c4d1c5a6f9be8d89baf7a1409f388c2430b73ff8f3f82ae5aae30e88"
+  },
+  "red-hot-hatchback.glb": {
+    "url": "https://cdn.mint.gg/owned-artifacts/a57a53c4de87116ab6b7ec2f44487389aab9e4ca0216954785c25fc9a18b7333",
+    "bytes": 1792344,
+    "sha256": "910abffc915f0d57c5ba9d9f27b8182aa10a2b416a057a6bcd094df3320d602b"
+  },
+  "red-hot-hatchback.webp": {
+    "url": "https://mint.gg/free-3d-models/red-hot-hatchback.webp",
+    "bytes": 10970,
+    "sha256": "f843d70056b7a9f4039771be200d70a47fa4dbbf40c17bf738ef4fb6c921abd6"
+  },
+  "road_damaged_Diffuse.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/road_damaged/road_damaged_diff_1k.jpg",
+    "bytes": 857072,
+    "sha256": "40286b168d8e2990a68c1a97e0162218cc4222b686f2810b8047783d573eddff"
+  },
+  "road_damaged_Rough.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/road_damaged/road_damaged_rough_1k.jpg",
+    "bytes": 653334,
+    "sha256": "a148f34c1e27a41edc35eab2def3e02bdbff3c15dd655263e8b8de230aaf9bec"
+  },
+  "road_damaged_nor_gl.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/road_damaged/road_damaged_nor_gl_1k.jpg",
+    "bytes": 962249,
+    "sha256": "9510546d571fe98e74ec6ebad0ddb5b3350f72f98aed3b23a80ec7bbc2e0c848"
+  },
+  "rooftop_day.hdr": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/rooftop_day_2k.hdr",
+    "bytes": 6155760,
+    "sha256": "a75b20d6dbdc9b683fd0be0cceef3eff7f04ae9737dcc451826dbbc4780f2951"
+  },
+  "rooftop_night.hdr": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/rooftop_night_2k.hdr",
+    "bytes": 6509158,
+    "sha256": "8ace3b81da7659381998ea4423fb4c7ffc1310ac27c4baa7a32088bd093de82e"
+  },
+  "silver-sedan-car.glb": {
+    "url": "https://cdn.mint.gg/owned-artifacts/f25096fa940b1ece067017b70fff6d9dff65aa610aabb08c3015b545d4a9c379",
+    "bytes": 2008392,
+    "sha256": "2d8ddf500d0c52fba30eb434afc0cf8d1efec6136ce9acc344c4c94a64041e63"
+  },
+  "silver-sedan-car.webp": {
+    "url": "https://mint.gg/free-3d-models/silver-sedan-car.webp",
+    "bytes": 8056,
+    "sha256": "a71155782012b59b222f577bdad5e671cdaac02fb8e05dc384b859804718003d"
+  },
+  "single-cab-pickup-truck.glb": {
+    "url": "https://cdn.mint.gg/owned-artifacts/c170704263b5aee466d06ae24d89c3b368baa5d3402447932a01692a1e16c790",
+    "bytes": 1763852,
+    "sha256": "d639c6d5331d950abc52217f54bf69f912b04dbd78cfe19a9e5ea381f44b9596"
+  },
+  "single-cab-pickup-truck.webp": {
+    "url": "https://mint.gg/free-3d-models/single-cab-pickup-truck.webp",
+    "bytes": 7698,
+    "sha256": "78ee2b302764469a0959ec4741f526328fb89df7e4f76078a8932c75e3fe4c23"
+  },
+  "street_lamp_02/street_lamp_02.bin": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/street_lamp_02/street_lamp_02.bin",
+    "bytes": 530092,
+    "sha256": "e544c04855dcf728ff2724f691f6784690b8ba3ac323a9a332e56b271ffe1d7c"
+  },
+  "street_lamp_02/street_lamp_02.gltf": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/street_lamp_02/street_lamp_02_1k.gltf",
+    "bytes": 6429,
+    "sha256": "3a8a42486c5dc4538a8b44aeeef502c64a1c9d0d42fa5610e37886c355337ff8"
+  },
+  "street_lamp_02/textures/street_lamp_02_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/street_lamp_02/street_lamp_02_arm_1k.jpg",
+    "bytes": 657710,
+    "sha256": "a1e2d654e7d5d48a1fdfbf720840192d171df54e5ea5f055145d0472d617eede"
+  },
+  "street_lamp_02/textures/street_lamp_02_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/street_lamp_02/street_lamp_02_diff_1k.jpg",
+    "bytes": 303714,
+    "sha256": "19882567313dd43fef60f9fa41a4c55f81a957f9fee539e931fc36a32e386b6c"
+  },
+  "street_lamp_02/textures/street_lamp_02_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/street_lamp_02/street_lamp_02_nor_gl_1k.jpg",
+    "bytes": 372301,
+    "sha256": "fdd9fb26ca853020ed156fdd84e90ce3f9a68bf94edf71c0ffe72add67e316c6"
+  },
+  "sunset_jhbcentral.hdr": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/sunset_jhbcentral_2k.hdr",
+    "bytes": 6099369,
+    "sha256": "d906ad6158a3bb9571ec82d238cdad7390211040aea506b3670b52475ad69737"
+  },
+  "sunset_jhbcentral.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/sunset_jhbcentral.jpg",
+    "bytes": 31418988,
+    "sha256": "6eb49907f8a3e19d9823616d02085a33c78c805d813fcd99ed16e9dd13f9dbfd"
+  },
+  "three-lamp-traffic-light.glb": {
+    "url": "https://cdn.mint.gg/owned-artifacts/2dcada134240a1f62ace0fb69f7ab27b3aed9dde77cdc9d6d7a33939144a94f8",
+    "bytes": 1582472,
+    "sha256": "db7474c5ce9542add230a7a412e513d4bf658d5227d5094fe73017c2f7537faf"
+  },
+  "three-lamp-traffic-light.webp": {
+    "url": "https://mint.gg/free-3d-models/three-lamp-traffic-light.webp",
+    "bytes": 8512,
+    "sha256": "d179839fa859205d7078bd5df811215acd8d525e93b6f9adc76d2d763a4f9aa2"
+  },
+  "wall-air-conditioner.glb": {
+    "url": "https://cdn.mint.gg/owned-artifacts/04dee12bb34dddb4870c8c57f78c28030b28f1eaf3ba74ed955c229d2ddc906f",
+    "bytes": 1166240,
+    "sha256": "ffa769928df7a0363842ceaac066fa540d60698c1645fac79414085daeff0f17"
+  },
+  "wall-air-conditioner.webp": {
+    "url": "https://mint.gg/free-3d-models/wall-air-conditioner.webp",
+    "bytes": 5686,
+    "sha256": "ed38dc4ea7d1cd34836b570904e23a4f47ef795c9e4ed1203797bd8cf12a25ad"
+  },
+  "water_manhole_cover/textures/water_manhole_cover_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/water_manhole_cover/water_manhole_cover_arm_1k.jpg",
+    "bytes": 669586,
+    "sha256": "6d5856a467c9286fc993f2bd80bb5c30464fd8a127c8418fc8fc6c34bc54231d"
+  },
+  "water_manhole_cover/textures/water_manhole_cover_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/water_manhole_cover/water_manhole_cover_diff_1k.jpg",
+    "bytes": 448420,
+    "sha256": "cb78919f60c929125317f19f9ecbba9f21089b7c0d6e0428c68f6fa401e6e720"
+  },
+  "water_manhole_cover/textures/water_manhole_cover_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/water_manhole_cover/water_manhole_cover_nor_gl_1k.jpg",
+    "bytes": 1008913,
+    "sha256": "e2c1eac759b8c7430ffc8c59a45f4db98f890f9a22c3d968605a81e99e92bf43"
+  },
+  "water_manhole_cover/water_manhole_cover.bin": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/water_manhole_cover/water_manhole_cover.bin",
+    "bytes": 202320,
+    "sha256": "ada713d1f6f879164d3475e2ee18d69b4c4ecc8f100126e3921b7b3ea42c9267"
+  },
+  "water_manhole_cover/water_manhole_cover.gltf": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/water_manhole_cover/water_manhole_cover_1k.gltf",
+    "bytes": 4253,
+    "sha256": "9d692740cb6e70cee977a6ccb54a270271b81250b47468e9ef6387bd58215cf9"
+  },
+  "white-delivery-van.glb": {
+    "url": "https://cdn.mint.gg/owned-artifacts/13f1d50ed2dc15df034427f87b2e335bdf67714e76a624e145fe125394d1286a",
+    "bytes": 1778440,
+    "sha256": "c3ee05226957ba82ae948b67933f40a586e00145b873397116b0ccf344b3828e"
+  },
+  "white-delivery-van.webp": {
+    "url": "https://mint.gg/free-3d-models/white-delivery-van.webp",
+    "bytes": 11912,
+    "sha256": "b6a470b3d5f418bdb41c40e9f14cfe6f3844f90d06e57c563641de95824da918"
+  },
+  "worn_asphalt_Diffuse.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_asphalt/worn_asphalt_diff_1k.jpg",
+    "bytes": 914719,
+    "sha256": "3bf71ad290730092ad2aee85e246b2e43318bc1f32261826ba91250e815b5f72"
+  },
+  "worn_asphalt_Rough.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_asphalt/worn_asphalt_rough_1k.jpg",
+    "bytes": 480395,
+    "sha256": "ad63ece01a94cb43f57a9d628fa9d28a560bffc8878749998ad3601831ab843f"
+  },
+  "worn_asphalt_nor_gl.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_asphalt/worn_asphalt_nor_gl_1k.jpg",
+    "bytes": 1503498,
+    "sha256": "5f835d192dac296674229a763553f356f5e206bb7f6d812bca5b0f38fc5302a4"
+  }
+}

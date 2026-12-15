@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hillbrow Rush • Vehicle studio</title>
+<style>
+*{box-sizing:border-box}
+body{background:#10131a;color:#f5f7fb;margin:auto;max-width:1360px;padding:3vw;font:15px/1.5 system-ui}
+header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+small,dt{font-size:11px;color:#b8c4da;letter-spacing:2px;text-transform:uppercase}
+a{color:#c1f67b}h1{font:italic 38px Impact,sans-serif;margin:0}em{color:#ff693d}
+main{display:grid;grid-template-columns:2fr 1fr;background:#1c2330;border-radius:16px;overflow:hidden;margin:24px 0}
+figure{margin:0;background:#394354;display:grid;align-content:center;position:relative;padding-bottom:40px}
+figure img{display:block;width:100%}
+nav{position:absolute;bottom:13px;width:100%;justify-content:center}
+button{background:#222b3b;color:white;border:1px solid transparent;border-radius:8px;padding:8px 15px;cursor:pointer;font:inherit}
+button[aria-pressed=true]{border-color:#c1f67b;color:#c1f67b}
+button:hover{background:#344156}
+aside{padding:clamp(16px,2.5vw,38px)}
+h2{font-size:28px;margin:10px 0;line-height:1.2}
+dl{display:flex;gap:18px;flex-wrap:wrap}dd{margin:0;font-size:17px}
+p{color:#bec9dd;font-size:14px}
+#download{background:#c1f67b;color:#142112;padding:10px 16px;display:inline-block;font-weight:700;border-radius:7px;text-decoration:none}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:16px 0 30px}
+section button{padding:0 0 9px;font-size:13px;text-align:left;overflow:hidden}
+section img{display:block;width:100%;margin-bottom:8px}section span{padding:0 10px}
+@media(max-width:850px){main{grid-template-columns:1fr}section{grid-template-columns:repeat(2,1fr)}}
+</style>
+<header><h1>HILLBROW <em>RUSH</em></h1><small>03 &nbsp; / &nbsp; Vehicle studio</small><a href="../collection/index.html">Original collection</a></header>
+<main><figure><a id="full"><img id="hero" alt=""></a><nav aria-label="View angle"><button>Front</button><button>Side</button><button>Rear</button></nav></figure>
+<aside aria-live="polite"><small id="status"></small><h2 id="title"></h2>
+<dl><div><dt>Length</dt><dd></dd></div><div><dt>Width</dt><dd></dd></div><div><dt>Height</dt><dd></dd></div></dl>
+<small id="tris"></small><p id="notes"></p>
+<a id="download" download>Download GLB</a><p><a id="source"></a></p></aside></main>
+<small>Fleet &nbsp; / &nbsp; 13 vehicles</small><section aria-label="Select a vehicle"></section>
+<footer><small>Metres &nbsp; / &nbsp; Y up &nbsp; / &nbsp; −Z forward &nbsp; / &nbsp; Road at Y = 0</small><a href="report.json">Measurements</a></footer>
+<p>BMW X5 G05 by BMW Car IT, <a href="../collection/BMW/LICENSE.txt">CC BY 4.0</a>. Adapted from the <a href="G05_main.rca">source scene</a> and meshes with reconstructed materials, mirrored parts, metric scale and updated axes. Branding rights are separate. Traffic models from the <a href="https://github.com/mintdotgg/free-3d-models">Mint originals catalogue</a> (CC0). Previews use Poly Haven rooftop lighting and a studio shadow, both excluded from the GLBs.</p>
+<script src="fleet.js"></script>
+<script>
+const el=id=>document.getElementById(id),angles=[...document.querySelectorAll('nav button')]
+let current=0,angle=0
+const label=n=>n==='X5'?'BMW X5 G05':n.replaceAll('-',' ').replace(/\b[a-z]/g,c=>c.toUpperCase())
+const cards=fleet.map(({name},i)=>{
+ const button=document.createElement('button')
+ button.innerHTML='<img alt="" src="'+name+'-front.jpg"><span>'+label(name)+'</span>'
+ button.onclick=()=>{current=i;update();if(innerWidth<851)document.querySelector('main').scrollIntoView()}
+ document.querySelector('section').append(button)
+ return button
+})
+angles.forEach((button,i)=>button.onclick=()=>{angle=i;update()})
+function update(){
+ const {name,size,triangles,source}=fleet[current],view=angles[angle].textContent
+ el('hero').src=el('full').href=name+'-'+view.toLowerCase()+'.jpg'
+ el('hero').alt=label(name)+' '+view
+ el('status').textContent=current?'Traffic study • single mesh':'Detail study • four wheel pivots'
+ el('title').textContent=label(name)
+ document.querySelectorAll('dd').forEach((d,i)=>d.textContent=size[[2,0,1][i]].toFixed(2)+' m')
+ el('tris').textContent=triangles.toLocaleString('en-ZA')+' triangles'
+ el('notes').textContent=current?'Estimated length with original proportions preserved. Wheels are fixed to the body.':'Reassembled from 15 mesh files. The paint, glass and trim are approximations. High detail model for close inspection.'
+ el('download').href=name+'.glb'
+ el('source').href=source
+ el('source').textContent=current?'Mint • CC0':'BMW Car IT • CC BY 4.0'
+ for(const [list,index] of [[angles,angle],[cards,current]])list.forEach((b,i)=>b.setAttribute('aria-pressed',i===index))
+}
+update()
+</script></html>
