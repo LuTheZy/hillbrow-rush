@@ -212,6 +212,7 @@ function draw(alpha,delta){
     cam.fov=(close?56:51)+speed*.065+(inDistrict&&!side?6:0)
   }
   const filming=mission?.shoot(cam,alpha)
+  poseDriver(o,cameraMode===2&&!filming,look,back)
   if(filming)document.body.classList.remove('driver')
   cabin.forEach(o=>o.visible=cameraMode===2||!!filming||quality.now.models>1.5)
   cam.updateProjectionMatrix()

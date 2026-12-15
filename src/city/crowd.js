@@ -44,11 +44,25 @@ const kinds=people.map((p,i)=>{
  for(let k=0;k<p.count;k++)tile[k]=raw[k*4+3]
  const shared={position:new T.BufferAttribute(raw,4,true),position4:new T.BufferAttribute(tile,1),normal:new T.BufferAttribute(new Int8Array(buffer,p.nor,p.count*4),4,true),
    uv:new T.BufferAttribute(new Uint16Array(buffer,p.uv,p.count*2),2,true),bone:new T.BufferAttribute(new Uint8Array(buffer,p.bone,p.count*4),4),weight:new T.BufferAttribute(new Uint8Array(buffer,p.weight,p.count*4),4,true)}
- const lods=p.lods.map(([at,n],l)=>{
+ const closeup=castData[p.name]
+ const lods=(closeup?[...p.lods,null]:p.lods).map((range,l)=>{
    const g=new T.BufferGeometry()
    for(const [k,a] of Object.entries(shared))g.setAttribute(k,a)
-   g.setIndex(new T.BufferAttribute(new Uint16Array(buffer,at,n),1));g.boundingSphere=new T.Sphere(new T.Vector3(),3)
-   const most=limits[l],act=new T.InstancedBufferAttribute(new Float32Array(most*4),4),wear=new T.InstancedBufferAttribute(new Float32Array(most*4),4)
+   if(!range){
+     // Dolly's close-up only. Lift the corners of her mouth and cheeks a few
+     // millimetres in bind space, leaving the street pedestrians unchanged.
+     const face=raw.slice()
+     for(let j=0;j<face.length;j+=4){
+       if(face[j+3]!==1||face[j+2]<200)continue
+       const x=Math.abs(face[j]),y=face[j+1]
+       const lift=(cx,cy,w,h)=>Math.exp(-(((x-cx)/w)**2+((y-cy)/h)**2))
+       face[j+1]+=Math.round(32*lift(235,15500,140,125)+14*lift(395,15700,180,165))
+     }
+     g.setAttribute('position',new T.BufferAttribute(face,4,true))
+   }
+   const indices=range?new Uint16Array(buffer,...range):new Uint16Array(decode(closeup).buffer)
+   g.setIndex(new T.BufferAttribute(indices,1));g.boundingSphere=new T.Sphere(new T.Vector3(),3)
+   const most=limits[l]??1,act=new T.InstancedBufferAttribute(new Float32Array(most*4),4),wear=new T.InstancedBufferAttribute(new Float32Array(most*4),4)
    g.setAttribute('act',act);g.setAttribute('wear',wear)
    const o=new T.InstancedMesh(g,material,most);o.frustumCulled=false;o.receiveShadow=true;o.customDepthMaterial=cast;o.count=0;scene.add(o)
    quality.listen(q=>{o.castShadow=q.moving>1})
@@ -175,7 +189,8 @@ function show(w){
  const far=view.distanceTo(cam.position)
  // Skip anyone behind the camera.
  if(far>7&&view.applyMatrix4(cam.matrixWorldInverse).z>1.5)return
- const l=k.lods[far<8*fine?0:far<26*fine?1:2],i=l.o.count,clip=clipAt[w.clip],long=k.speeds[clip.i][0]
+ const closeup=k.lods[3]&&far<12&&api.extras.includes(w)
+ const l=k.lods[closeup?3:far<8*fine?0:far<26*fine?1:2],i=l.o.count,clip=clipAt[w.clip],long=k.speeds[clip.i][0]
  if(i>=l.most)return
  let f
  if(clip.name==='walk'||clip.i<2)f=(w.time/long%1)*clip.n
