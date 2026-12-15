@@ -10,7 +10,7 @@ A driving game set in Hillbrow, Berea and Yeoville, Johannesburg. It runs offlin
 2. Open **index.html** in desktop Edge or Chrome. Nothing needs installing.
 3. Follow the yellow line to the **!** on the map for the mission, or drive wherever you like.
 
-Arrow keys drive, **1** to **5** choose a start, **V** changes camera, **N** opens the map and **H** lists every control.
+Arrow keys drive, **1** to **5** choose a start, **V** changes camera, **N** opens the map, **J** changes the radio and **H** lists every control.
 
 ## Graphics settings
 

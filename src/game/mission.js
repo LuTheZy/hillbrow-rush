@@ -131,11 +131,12 @@ function driveRival(c,tick){
 
 // ---- sound: a small log-drum groove, a hooter and a rim shot ----
 const sound_=(()=>{
- let out=null,next=0,step_=0,noise=null
+ let out=null,band=null,next=0,step_=0,noise=null
  const ready=()=>{
    if(!audio)return false
    if(!out){
      out=audio.createGain();out.gain.value=0;out.connect(audio.destination)
+     band=audio.createGain();band.connect(out)
      noise=audio.createBuffer(1,audio.sampleRate*.3,audio.sampleRate);const d=noise.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1
    }
    return true
@@ -144,22 +145,24 @@ const sound_=(()=>{
    const o=audio.createOscillator(),g=audio.createGain();o.type=type;o.frequency.setValueAtTime(from,at);o.frequency.exponentialRampToValueAtTime(to,at+length*.6)
    g.gain.setValueAtTime(0,at);g.gain.linearRampToValueAtTime(level,at+.006);g.gain.exponentialRampToValueAtTime(.001,at+length);o.connect(g).connect(to_);o.start(at);o.stop(at+length+.02)
  }
- function hiss(at,length,level,high){
+ function hiss(at,length,level,high,to_=out){
    const n=audio.createBufferSource(),f=audio.createBiquadFilter(),g=audio.createGain();n.buffer=noise;f.type='highpass';f.frequency.value=high
-   g.gain.setValueAtTime(level,at);g.gain.exponentialRampToValueAtTime(.001,at+length);n.connect(f).connect(g).connect(out);n.start(at);n.stop(at+length)
+   g.gain.setValueAtTime(level,at);g.gain.exponentialRampToValueAtTime(.001,at+length);n.connect(f).connect(g).connect(to_);n.start(at);n.stop(at+length)
  }
  const bass=[55,0,0,55,0,0,65.4,0,0,49,0,49,0,0,73.4,0],chords=[[220,261.6,329.6],[174.6,220,261.6],[196,246.9,293.7],[164.8,196,246.9]],beat=60/112/4
  return {
    update(level){
      if(!ready())return
      out.gain.setTargetAtTime(muted||paused?0:level,audio.currentTime,.25)
+     // The groove gives way to the player's own music. Effects stay.
+     band.gain.setTargetAtTime(radio.ownMusic?0:1,audio.currentTime,.1)
      if(next<audio.currentTime)next=audio.currentTime+.05
      while(level>0&&next<audio.currentTime+.15){
        const k=step_%16,bar=(step_>>4)%4
-       if(k%4===0)tone(next,120,44,.2,.5);hiss(next,k%4===2?.07:.03,k%4===2?.16:.07,7000)
-       if(k===4||k===12||k===15)hiss(next,.09,.16,2200)
-       if(bass[k])tone(next,bass[k]*2.1,bass[k],.34,.6,'triangle')
-       if(k===0||k===6||k===11)for(const f of chords[bar])tone(next,f,f,.42,.055,'triangle')
+       if(k%4===0)tone(next,120,44,.2,.5,'sine',band);hiss(next,k%4===2?.07:.03,k%4===2?.16:.07,7000,band)
+       if(k===4||k===12||k===15)hiss(next,.09,.16,2200,band)
+       if(bass[k])tone(next,bass[k]*2.1,bass[k],.34,.6,'triangle',band)
+       if(k===0||k===6||k===11)for(const f of chords[bar])tone(next,f,f,.42,.055,'triangle',band)
        step_++;next+=beat
      }
    },
@@ -385,7 +388,7 @@ const goal=()=>mode==='race'||mode==='grid'?{to:marks[race.next],text:race.next=
 const icons=()=>mode==='free'?[{x:door[0],s:door[1],text:'!',color:'#ffd21f',ink:'#15181d'}]:mode==='race'||mode==='grid'?[{x:marks[race.next][0],s:marks[race.next][1],text:String(race.next+1),color:'#ffd21f',ink:'#15181d'},{x:rival.body.x,s:rival.body.s,text:'L',color:'#ff3b2f',ink:'#fff'}]:[]
 function key(e){
  if(mode==='film'){
-   if(e.code==='KeyP'||e.code==='KeyM')return false
+   if(e.code==='KeyP'||e.code==='KeyM'||e.code==='KeyJ')return false
    if(e.code==='Escape'){while(film)film.i=film.beats.length-1,nextBeat()}
    else if(['Enter','Space'].includes(e.code)){e.preventDefault();nextBeat()}
    return true

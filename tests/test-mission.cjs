@@ -91,6 +91,21 @@ require('fs').mkdirSync('graft',{recursive:true})
    return {free,spills,ruined,again,struck,recovers,replay,left}
  })
  console.log(rules)
+ const music=await page.evaluate(async()=>{
+   // Every section of every track can be heard without clipping at the radio's volume.
+   const levels=[]
+   for(const t of radio.tracks)for(const s of [0,3,5]){
+     const beat=60/t.bpm/4,ctx=new OfflineAudioContext(1,Math.ceil(32*beat*22050),22050),ch=radio.channel(ctx,ctx.destination);let at=0
+     ch.out.gain.value=.34
+     for(let i=0;i<32;i++)at+=radio.note(ch,t,s*128+i,at)
+     const d=(await ctx.startRendering()).getChannelData(0);let q=0,peak=0;for(const v of d){q+=v*v;peak=Math.max(peak,Math.abs(v))}
+     levels.push([Math.sqrt(q/d.length),peak])
+   }
+   const seen=[];radio.tune(0);for(let i=0;i<=radio.own;i++){seen.push(radio.choice);radio.skip()}
+   return {quiet:Math.min(...levels.map(l=>l[0])),peak:Math.max(...levels.map(l=>l[1])),cycle:seen.join(),back:radio.choice===0}
+ })
+ console.log(music)
+ assert.ok(music.quiet>.012&&music.peak<.95&&music.cycle==='0,1,2,3,4'&&music.back)
  assert.ok(Object.values(rules).every(Boolean))
  assert.deepEqual(errors,[])
  console.log('PASS')

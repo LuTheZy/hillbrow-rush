@@ -1,5 +1,5 @@
 node_modules/
-graft/
+/graft/
 .playwright-mcp/
 
 # Local copies of earlier versions and packaged downloads

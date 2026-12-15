@@ -25,6 +25,14 @@ Follow the yellow line to the **!** on the map and stop inside the yellow ring o
 
 The script, shots, race rules and Lucky's driving are in mission.js. Each line of the scene is one entry in `opening`, `won` or `lost`, and phone calls during the race are in `calls`. `node tests/test-mission.cjs` plays the whole mission, won and lost.
 
+## Radio
+
+**J** changes the radio in free roam: Ponte Sunset, Rank 13, Rockey Nights, M31 Midnight, then **Your music**. Each track lasts about two minutes and leads into the next. The choice is kept in the browser. The radio stops for missions, which have their own music.
+
+Choose **Your music** to play YouTube Music, Spotify or anything else in another tab or app. It silences all game music, missions included, and keeps the engine, crashes and other effects. The media keys on the keyboard still control the other player. The game cannot see or control what is playing there.
+
+The tracks are original and synthesised from the notes in src/game/radio.js, so there are no recordings to license.
+
 ## Handling
 
 Hillbrow uses the `sport` setup in x5.js, with more grip and steering lock, quicker steering, torque vectoring, a lower centre of mass and firmer damping. At a steady 40 km/h on full steering it turns in a radius of about 9.7 m, against 14.9 m for the measured X5. The proving ground keeps the measured X5 setup.
@@ -74,6 +82,7 @@ The project includes an offline reference gallery at assets/reference/hillbrow.h
 | src/city: terrain.js, streets.js | Ground heights, bridges, kerbs, the road network, signals and route finding |
 | src/city: city-build.js, city-detail.js | Ground, buildings, shops, bridges, road paint, street furniture, trees and landmarks |
 | src/game: quality.js | Graphics settings, presets and the suggested preset |
+| src/game: radio.js | Free roam music |
 | src/game: mission.js, hud.js, test-drive.js | Mission, dials and map, and the main loop |
 | src/car | Car physics, cockpit, collisions, dents and engine sound |
 | src/city: traffic.js, crowd.js | Vehicles and pedestrians |

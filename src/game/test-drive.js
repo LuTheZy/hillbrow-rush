@@ -112,6 +112,7 @@ onkeydown=e=>{
   if(e.code==='KeyT')$('data').hidden=!$('data').hidden
   if(e.code==='KeyU')$('tune').hidden=!$('tune').hidden
   if(e.code==='KeyM'){muted=!muted;tell(muted?'Sound off':'Sound on')}
+  if(e.code==='KeyJ'&&inDistrict)radio.skip()
   if(e.code==='KeyX')download()
   if(e.code==='KeyV'){
     cameraMode=(cameraMode+1)%cameras.length
@@ -234,6 +235,7 @@ function draw(alpha,delta){
    ...c.wheels.map((w,i)=>['FL','FR','RL','RR'][i]+[w.load,w.slip*100,w.angle*57.296,w.travel*1000].map((n,j)=>n.toFixed(j===1||j===2?1:0).padStart(8)).join(''))
   ].join('\n')
   engine?.update(c,cameraMode===2,muted||paused)
+  radio.update(inDistrict&&mission.mode==='free')
 }
 let pace=1/60,settled=0,counted=0
 function frame(now){
