@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kotze Street • Hillbrow Rush</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;padding:clamp(15px,3vw,48px);max-width:1550px;background:#101315;color:#f8f5ed;font:16px/1.45 system-ui,sans-serif}
+header,nav,footer,.links{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+header,footer{justify-content:space-between}
+small{color:#ffc248;letter-spacing:3px;font-weight:800}
+h1{margin:0;font:bold italic clamp(32px,4vw,58px) Arial;letter-spacing:-1.5px}
+a,button{background:#24292d;color:inherit;padding:.69em 1em;border:1px solid #444b50;border-radius:6px;cursor:pointer;text-decoration:none;font:600 14px system-ui}
+a:last-child,button[aria-pressed=true]{background:#ffc248;color:#161719;border-color:transparent}
+nav{margin:20px 0 12px}
+nav span,footer{color:#bac1c7;font-size:14px}
+nav span{margin-left:auto}
+figure{margin:0;aspect-ratio:16/9;position:relative;overflow:hidden;--cut:45%;border-radius:8px}
+img,input{position:absolute;inset:0;width:100%;height:100%;margin:0}
+#before{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+figure b{position:absolute;top:14px;left:14px;padding:5px 11px;background:#0c0d0fcd;border-radius:4px;font-size:13px}
+figure b+b{right:14px;left:auto}
+i{position:absolute;left:var(--cut);height:100%;width:2px;background:#fff;box-shadow:0 0 6px #111}
+i:after{content:'↔';position:absolute;top:50%;transform:translate(-50%,-50%);background:#fff;color:#15181a;border-radius:50%;padding:6px 10px;font:700 23px Arial}
+input{opacity:0;cursor:ew-resize}
+figure:focus-within{outline:2px solid #ffc248}
+footer{margin-top:12px}
+</style>
+<header><div><small>HILLBROW RUSH</small><h1>Kotze Street</h1></div>
+<div class="links"><a href="../../index.html?kotze=before">Drive original</a><a href="../../index.html?kotze=after">Drive upgrade ↗</a></div></header>
+<nav><button data-shot="car" aria-pressed="true">BMW X5</button><button data-shot="street" aria-pressed="false">Street</button><button data-shot="shops" aria-pressed="false">Dolly’s kitchen</button><span>Drag the divider or use the arrow keys</span></nav>
+<figure><img id="after" src="car-after.png" alt="Upgraded scene"><img id="before" src="car-before.png" alt="Original scene"><b>Original</b><b>Upgrade</b><i></i><input type="range" value="45" aria-label="Amount of original scene visible"></figure>
+<footer><span>Game captures · 1440 × 810 · High · Fixed camera</span><span>W to drive · V for camera · R to restart · O for graphics</span></footer>
+<p>Drive ahead and stop at Dolly’s marker. For a fair comparison, use the same graphics preset and window size in each run. Turn off “Lower resolution when slow” and compare the frame rate and resolution shown in the game.</p>
+<script>
+const slider=document.querySelector('input')
+slider.oninput=()=>slider.parentNode.style.setProperty('--cut',slider.value+'%')
+for(const button of document.querySelectorAll('button'))button.onclick=()=>{
+ for(const b of document.querySelectorAll('button'))b.setAttribute('aria-pressed',b===button)
+ for(const image of document.images)image.src=button.dataset.shot+'-'+image.id+'.png'
+}
+</script>
+</html>

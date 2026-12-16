@@ -17,6 +17,9 @@ const choose=a=>a[Math.floor(random()*a.length)]
 const scatter=(x,s)=>{const n=Math.sin(x*12.9898+s*78.233)*43758.5453;return n-Math.floor(n)}
 
 // ---- lighting ----
+const kotzeMode=new URLSearchParams(location.search).get('kotze')
+const upgradeKotze=kotzeMode!=='before'
+const kotzeShops=[]
 const hdr=new RGBELoader().parse(decode(districtData.sky).buffer)
 const env=new T.DataTexture(hdr.data,hdr.width,hdr.height,T.RGBAFormat,hdr.type)
 env.mapping=T.EquirectangularReflectionMapping;env.colorSpace=T.LinearSRGBColorSpace
@@ -24,14 +27,17 @@ env.flipY=true;env.magFilter=env.minFilter=T.LinearFilter;env.needsUpdate=true
 scene.environment=env
 // Keep rooftop photography in the reflections and use the sky above the horizon.
 const skyDome=mesh(new T.SphereGeometry(1600,64,32),new T.ShaderMaterial({
- side:T.BackSide,depthWrite:false,uniforms:{panorama:{value:env}},
+ side:T.BackSide,depthWrite:false,uniforms:{panorama:{value:env},kotzeLight:{value:0}},
  vertexShader:'varying vec3 dir; void main(){dir=position;gl_Position=projectionMatrix*viewMatrix*vec4(position+cameraPosition,1.);}',
- fragmentShader:`varying vec3 dir;uniform sampler2D panorama;
+ fragmentShader:`varying vec3 dir;uniform sampler2D panorama;uniform float kotzeLight;
  void main(){
    vec3 v=normalize(dir);
    vec2 uv=vec2(atan(v.z,v.x)*.159155+.5,.58+.34*max(v.y,0.));
    vec3 rgb=texture2D(panorama,uv).rgb;
    gl_FragColor=vec4(mix(vec3(.67,.61,.53),rgb/(rgb+.8),smoothstep(-.04,.27,v.y)),1.);
+   float sunward=max(0.,dot(v,normalize(vec3(-177.,103.,-20.))));
+   gl_FragColor.rgb=mix(gl_FragColor.rgb,gl_FragColor.rgb*vec3(.58,.79,1.05)
+     +vec3(.69,.39,.13)*pow(sunward,9.)+vec3(2.,1.6,.92)*pow(sunward,200.),kotzeLight);
    #include <colorspace_fragment>
  }`
 }))
@@ -161,6 +167,43 @@ const groundSkins={
  grass:[groundMaterial(groundPhotos.grass,0x98a878),5,kerbHeight],
  yard:[groundMaterial(groundPhotos.dirt,0xb19c80),6,kerbHeight]
 }
+if(upgradeKotze){
+ const tar=groundSkins.tar[0],base=tar.onBeforeCompile
+ tar.onBeforeCompile=s=>{
+   base(s)
+   s.fragmentShader=s.fragmentShader.replace('#include <opaque_fragment>',`
+     // Project into Kotze's road axes. Polish follows the wheel tracks,
+     // with dusty gutters, tar seams and a finer aggregate between lanes.
+     vec2 delta=vMapUv*7.5-vec2(-639.28746,-345.13894);
+     vec2 road=mat2(-.9928,-.1198,-.1198,.9928)*delta;
+     float block=1.-smoothstep(51.,86.,length(delta));
+     if(block>0.){
+       float r=abs(road.y),track=abs(abs(r-2.55)-.83);
+       float wear=1.-smoothstep(.08,.56,track+.07*sin(road.x*.47));
+       float edge=smoothstep(4.6,5.72,r);
+       float grain=dot(texture2D(map,vMapUv*3.7).rgb,vec3(.333))/max(.015,mean);
+       float seam=1.-smoothstep(.004,.027,abs(r-4.88-.025*sin(road.x*.86)-.016*grain));
+       vec3 asphalt=mix(outgoingLight,vec3(dot(outgoingLight,vec3(.33))),.36);
+       asphalt=mix(asphalt,vec3(.058,.062,.069)*(.8+.2*grain),.49);
+       asphalt*=vec3(.77,.84,.94)*(.96+.1*grain-.14*wear-.45*seam);
+       asphalt=mix(asphalt,asphalt*vec3(1.44,1.27,1.07),edge);
+       // Weathered kerb paint and rectangular storm drain grates.
+       float stripe=1.-smoothstep(.044,.05+fwidth(r),abs(r-5.36));
+       float ends=1.-smoothstep(26.,27.,abs(road.x));
+       asphalt=mix(asphalt,vec3(.59,.36,.065),stripe*ends*smoothstep(.43,1.23,grain));
+       float grate=abs(mod(road.x+sign(road.y)*4.,16.)-8.);
+       if(grate<.49&&abs(r-5.13)<.215&&ends>.5){
+         float slot=step(.033,mod(grate,.071))*step(grate,.439)*step(abs(r-5.13),.173);
+         asphalt=vec3(.041,.039,.037)*grain*(1.-.86*slot);
+       }
+       asphalt*=1.-.55*smoothstep(5.55,5.77,r);
+       vec3 eye=normalize(vViewPosition);
+       float sheen=pow(1.-max(0.,dot(eye,normal)),5.);
+       outgoingLight=mix(outgoingLight,asphalt+vec3(.051,.063,.075)*sheen*(.4+.3*wear),block);
+     }
+     #include <opaque_fragment>`)
+ }
+}
 for(const [kind,at,count,indexAt,indexCount] of cityMap.meshes){
  const flat=new Float32Array(mapBytes.buffer,at,count*2),index=new Uint16Array(mapBytes.buffer,indexAt,indexCount)
  const [material,size,lift]=groundSkins[kind],p=new Float32Array(count*3),n=new Float32Array(count*3),uv=new Float32Array(count*2)
@@ -239,6 +282,7 @@ const footprints=new Hash(24,2),shopfronts=[],landmarks={}
 const flatStyles=Object.entries(layerOf).filter(([n])=>n.startsWith('flats')).map(e=>e[1])
 function shopUnit(near,far,a,b,t,y1,zmin){
  const x=(a[0]+b[0])/2,s=(a[1]+b[1])/2,l=Math.hypot(b[0]-a[0],b[1]-a[1]),y0=land.height(x+t[1]*1.2,s-t[0]*1.2),top=Math.min(y1-.15,y0+3.5)
+ if(upgradeKotze&&Math.hypot(x+639,s+345)<92)kotzeShops.push({x,s,t,l,y0,top,y1})
  const pick=Math.floor(random()*(layerCount-layerOf.shops)*2),layer=layerOf.shops+(pick>>1),half=pick%2
  // Two shops share a layer. v runs up from the bottom of the image.
  const v0=half?.003:.503,v1=half?.497:.997

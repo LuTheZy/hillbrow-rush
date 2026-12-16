@@ -305,6 +305,13 @@ const indoors=(x,s,m=0)=>footprints.near(x,s).some(f=>inRing(x,s,f.ring)||m&&f.r
 }
 const crowns=[0,1].map(v=>crownGeometry(16,v)),trunks=[0,1].map(trunkGeometry)
 const greens=[0x5f7d2c,0x6d8a33,0x4f6f2b,0x7b8c3a,0x587534],blooms=[0x8d6fc4,0x9a7bd0,0x7f63b8]
+if(upgradeKotze){
+ const p=reserved[0],a=Math.sin(p.yaw),b=Math.cos(p.yaw)
+ for(const [along,side,size] of [[-25,7,1.1],[-15,-7,.92],[11,-7.1,1.12],[19,7,1],[33,-7.3,1.1],[39,7,.88]]){
+   const x=p.x+along*a+side*b,s=p.s+along*b-side*a
+   if(land.beyondKerb(x,s)>.65&&!indoors(x,s,2))trees.push({x,s,size,bloom:along===19||along===-15})
+ }
+}
 trees.forEach((t,i)=>{
  const v=i%2,y=land.height(t.x,t.s),rot=scatter(t.x,t.s)*6.28,h=t.size*(t.shrub?.5:1),tile=tileOf(t.x,t.s),b=tile.batches||(tile.batches=new Map()),tones=t.bloom?blooms:greens
  for(const [kind,geo,material,color] of [['trunk'+v,trunks[v],plainMaterial,t.bloom?0x6a5c4d:0x8b8069],['crown'+v,crowns[v],leafMaterial,tones[i%tones.length]]]){

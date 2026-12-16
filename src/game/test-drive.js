@@ -7,7 +7,15 @@ const stations=inDistrict?district.starts:[
  ['Hill',73,0,'6% grade • stop and hold S']
 ]
 const setup=inDistrict?sport:spec,params={...setup},keys=new Set(),buttons=[]
+const compareKotze=inDistrict&&['before','after'].includes(kotzeMode)&&!new URLSearchParams(location.search).has('capture')
 let c,previous,station=0,paused=false,record=[],play=null,rows=[],start,braking,warning='',until=0
+if(compareKotze){
+  station=stations.findIndex(s=>s[0]==='Kotze')
+  const spot=reserved[0],x=spot.x-23*Math.sin(spot.yaw)-3.6*Math.cos(spot.yaw),s=spot.s-23*Math.cos(spot.yaw)+3.6*Math.sin(spot.yaw)
+  stations[station]=['Kotze',x,s,'Kotze Street · '+kotzeMode,spot.yaw,land.height(x,s)]
+  quality.now.fps=1
+  $('fps').hidden=false
+}
 let cameraAngle,shiftDelay,acc=0,dropped=0,last=performance.now(),audio,engine,muted=false
 const speedOf=o=>Math.hypot(o.v,o.u)*3.6
 // Dense trim that cannot be made out through the tinted glass from outside.
@@ -217,6 +225,7 @@ function draw(alpha,delta){
   cabin.forEach(o=>o.visible=cameraMode===2||!!filming||quality.now.models>1.5)
   cam.updateProjectionMatrix()
   if(inDistrict){cam.updateMatrixWorld();mission.draw(o,alpha);district.update(mission.focus(o),alpha)}
+  kotzeScene?.update(o)
   renderer.render(scene,cam)
   $('notice').textContent=mapView.open?'':paused?'Paused. Press P to resume':performance.now()<until?warning:play?'Replay':''
   $('speed').textContent=Math.round(speed)
@@ -238,7 +247,7 @@ function draw(alpha,delta){
   engine?.update(c,cameraMode===2,muted||paused)
   radio.update(inDistrict&&mission.mode==='free')
 }
-let pace=1/60,settled=0,counted=0
+let pace=1/60,settled=0,counted=performance.now(),framesDrawn=0
 function frame(now){
   const delta=Math.max(0,(now-last)/1000);last=now
   // Trade resolution for smoothness when frames stay slow.
@@ -251,7 +260,11 @@ function frame(now){
     while(acc>=dt&&!paused){tick();acc-=dt}
   }
   draw(paused?1:acc/dt,delta)
-  if(quality.now.fps&&now-counted>400){counted=now;$('fps').textContent=Math.round(1/pace)+' fps  '+renderer.domElement.width+' × '+renderer.domElement.height}
+  framesDrawn++
+  if(now-counted>500){
+    if(quality.now.fps)$('fps').textContent=Math.round(framesDrawn*1000/(now-counted))+' fps  '+renderer.domElement.width+' × '+renderer.domElement.height
+    counted=now;framesDrawn=0
+  }
   requestAnimationFrame(frame)
 }
 reset();requestAnimationFrame(frame)

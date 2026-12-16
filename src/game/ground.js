@@ -119,6 +119,7 @@ function loadX5(){
     const mat=new T.MeshStandardMaterial({color:new T.Color(r,g,b),metalness:p.metallicFactor,
       roughness:p.roughnessFactor,transparent:a<1,opacity:a,depthWrite:a===1,
       emissive:new T.Color(...(m.emissiveFactor||[0,0,0]))})
+    mat.name=m.name
     if(m.name.endsWith('_red'))lamps.push(mat)
     if(m.name.endsWith('_Paint'))mat.color.set(0x1260a5)
     return mat

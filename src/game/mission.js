@@ -38,6 +38,23 @@ function parkRival(g,a,b,yaw=0){
  if(q.o)mend(q.o)
  Object.assign(q,{x,s,yaw:g.yaw+yaw,vx:0,vs:0,rate:0,awake:false,moved:false,damage:0,still:0,y:land.height(x,s)})
  Object.assign(rival,{on:false,v:0,out:0,stuck:0,done:false});traffic.promote(q);settle(q);traffic.show(q)
+ if(upgradeKotze&&!q.o.userData.trim){
+   q.o.userData.trim=true
+   const part=(x,y,z,w,h,d,material,angle=0)=>{
+     const m=mesh(new T.BoxGeometry(w,h,d),material,q.o)
+     m.position.set(x,y,z);m.rotation.y=angle
+   }
+   const black=new T.MeshStandardMaterial({color:0x13171b,roughness:.32})
+   const red=new T.MeshStandardMaterial({color:0x92090d,emissive:0xbc1509})
+   part(0,1.374,1.635,1.32,.052,.21,black)
+   part(0,1.355,1.744,.63,.022,.012,red)
+   part(0,.33,1.99,1.22,.14,.077,black)
+   part(0,.57,2.006,.48,.12,.029,new T.MeshLambertMaterial({color:0xe6dec1}))
+   for(const r of [-1,1]){
+     part(.566*r,.845,1.857,.48,.145,.096,black,r*.235)
+     part(.58*r,.86,1.91,.428,.053,.021,red,r*.235)
+   }
+ }
 }
 // The race line: centre points three metres apart with the usable width, a speed limit and the distance run.
 const course=(()=>{

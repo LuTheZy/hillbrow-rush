@@ -247,6 +247,23 @@ function map(ctx,c,w,h){
 const shadowAt=new T.Vector3(1e9,0,0),lightRight=new T.Vector3(0,1,0).cross(sunlight).normalize(),lightUp=sunlight.clone().cross(lightRight)
 function moveShadows(c){
  const ahead=32,x=c.x+Math.sin(c.yaw)*ahead,z=-c.s-Math.cos(c.yaw)*ahead
+ if(upgradeKotze){
+   const range=Math.hypot(c.x-reserved[0].x,c.s-reserved[0].s)
+   const light=1-T.MathUtils.smoothstep(range,55,155)
+   if(light!==sun.userData.kotze){
+     sun.userData.kotze=light
+     sunlight.set(-110,149,-63).lerp(new T.Vector3(-177,103,-20),light).normalize()
+     sun.color.setRGB(1,1-.205*light,1-.44*light)
+     sun.intensity=2.9+1.45*light
+     scene.children.find(o=>o.isHemisphereLight).intensity=1.75-.72*light
+     scene.fog.density=.00092+.00195*light
+     skyDome.material.uniforms.kotzeLight.value=light
+     lightRight.set(0,1,0).cross(sunlight).normalize()
+     lightUp.crossVectors(sunlight,lightRight)
+     shadowsStale=true
+   }
+ }
+ if(shadowsStale){sun.target.position.set(x,c.h,z);sun.position.copy(sun.target.position).addScaledVector(sunlight,330)}
  if(!quality.now.shadows)return
  // Moving casters need a fresh map every frame.
  if(quality.now.moving)sun.shadow.needsUpdate=true
