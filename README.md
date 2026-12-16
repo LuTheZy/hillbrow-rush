@@ -2,6 +2,8 @@
 
 A driving game set in Hillbrow, Berea and Yeoville, Johannesburg. It runs offline in the browser.
 
+The browser game stays at the repository root. The separate [HillbrowRushUE5 project](HillbrowRushUE5/README.md) contains the Unreal Engine shell and [Kotze Street prototype brief](HillbrowRushUE5/PROTOTYPE.md).
+
 ![Pretoria Street, Hillbrow](docs/images/hillbrow.png)
 
 ## Play
